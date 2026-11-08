@@ -1,0 +1,12 @@
+只读数据库核验（inspect_state，run_id dec2e3562df94202be90ffbeab603e6f）
+数据库：D:\mumu\work\data\state\runs\677a780d3ecc\events.sqlite
+rows = 20002
+checkpoint = 20002
+additions:
+  increment-late  2026-02-28T23:59:00+00:00
+  increment-new   2026-03-02T03:46:35+00:00
+aggregate:
+  assistant  requests=14009  input_tokens=12633388  output_tokens=4310320
+  batch      requests=2023   input_tokens=1816567   output_tokens=616515
+  search     requests=3970   input_tokens=3568992   output_tokens=1219714
+matches_gold = true

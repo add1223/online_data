@@ -1,0 +1,11 @@
+--- 04. 增量事件处理与故障恢复/附件/student_atomicity.py
++++ submissions/lab04/student_atomicity.py
+@@ -10,7 +10,7 @@
+ from coursekit.common import OUT, write_json
+ from coursekit.evidence import capture_callable
+ 
+-COMMIT_EARLY = True  # 本人改为 False；先预测失败后的行数与检查点。
++COMMIT_EARLY = False  # 本人改为 False；先预测失败后的行数与检查点。
+ 
+ 
+ def apply(con, fail=False):

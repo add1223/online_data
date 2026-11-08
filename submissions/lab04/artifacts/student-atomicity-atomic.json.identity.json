@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab04/student-atomicity-atomic.json",
+  "sha256": "e62e9cc941533fa950e7205c3ee5f638d1297f1260dc167cf2944a7e79c69a9e",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "04",
+    "run_id": "01424c14fc06496d98c08baa77020ab2",
+    "captured_at": "2026-11-04T03:13:05.959792+00:00",
+    "stage": "student_atomicity"
+  }
+}

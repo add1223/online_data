@@ -1,0 +1,5 @@
+数据库：data/state/runs/677a780d3ecc/events.sqlite
+SHA-256：448312a4878227cb193396fe349ebc9f707229876be1c7a646f8f519157d8367
+大小：1,851,392 字节（约 1.77 MiB）
+重建顺序：data/raw/events.jsonl → lab01 往返回执 → lab02 Silver/Gold → lab03 benchmark.json → lab04 主流程。
+说明：提交包不复制二进制数据库，按上面的路径和摘要可核对；数据库由 lab04 重新生成，run_id 为 677a780d3ecc。

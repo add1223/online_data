@@ -1,0 +1,255 @@
+{
+  "kind": "coursekit.submission",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "04",
+    "run_id": "e4041947e86a4f359defbbc21c36ee39",
+    "captured_at": "2026-11-07T15:39:33.980529+00:00",
+    "stage": "submission"
+  },
+  "report": {
+    "file": "实验04报告_2410311322.pdf",
+    "sha256": "b6db1476d56535e5b2d49ccfd0475d215f3e2903db92ade4fc955f850461d2af"
+  },
+  "files": [
+    {
+      "file": "artifacts/database_sha256.txt",
+      "sha256": "ce2d8f23c58fee37833fbf155de208c5229bbf20806986cfc97399bd0fba5606"
+    },
+    {
+      "file": "artifacts/db_verify.txt",
+      "sha256": "953e8264fcb2a7c629b36c631ee65f1e1d3ab09793c1316ea7a7aa0175f9d959"
+    },
+    {
+      "file": "artifacts/latest.json",
+      "sha256": "da443381759ad4245ce713deb494e09b55d92ea150013647df0f8c38239802e7"
+    },
+    {
+      "file": "artifacts/realtime_service.json",
+      "sha256": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c"
+    },
+    {
+      "file": "artifacts/replay.json",
+      "sha256": "f4af271cb73a440dc7d04ea7b751c52a8b60a9db668b660f591284d485be37e0"
+    },
+    {
+      "file": "artifacts/student-atomicity-atomic.json",
+      "sha256": "e62e9cc941533fa950e7205c3ee5f638d1297f1260dc167cf2944a7e79c69a9e"
+    },
+    {
+      "file": "artifacts/student-atomicity-atomic.json.identity.json",
+      "sha256": "4a8f4b7eb1cdf468885a580769548ba8535ed8c9c107593416ae5953d8e36cd5"
+    },
+    {
+      "file": "artifacts/student-atomicity-early.json",
+      "sha256": "d72683935b78c0be751ed2183145bcb473be127e9c85140e6426f9f1092e52c5"
+    },
+    {
+      "file": "artifacts/student-atomicity-early.json.identity.json",
+      "sha256": "32367b4605ed2b30904eca5b3c6f385cc6b4ab7505c01e1c7061527d83e98f71"
+    },
+    {
+      "file": "atomicity.diff",
+      "sha256": "24a52396f7ddcde3bf76b1953c7db61e4bf84d8a13d6d9efb766917d24102b68"
+    },
+    {
+      "file": "conflict_probe.py",
+      "sha256": "830725855b672ba202ca08962d5564bc955c1710ba8865774140f74a6cd40b2e"
+    },
+    {
+      "file": "evidence/00-实验环境.png",
+      "sha256": "f0bd29e1c82ecc603611821375a8c589c59a27f5e5d289514e710360218ff3e2"
+    },
+    {
+      "file": "evidence/01-身份登记.png",
+      "sha256": "b6e3d257e8e0778166875f17e476ad40e79687d8725c8734b54ab427ea22120a"
+    },
+    {
+      "file": "evidence/01424c14fc06496d98c08baa77020ab2-student_atomicity.html",
+      "sha256": "b034eaeb592eb6675434465008572fe69d4a5ea71fd2e1187be4f04d00c08653"
+    },
+    {
+      "file": "evidence/01424c14fc06496d98c08baa77020ab2-student_atomicity.json",
+      "sha256": "5ea7e9538425076a4abf049b2fec46a89efa3919528716c1e30e6ce86ee9f505"
+    },
+    {
+      "file": "evidence/02-主流程结果.png",
+      "sha256": "adce77246135bd4c6a3eecdff76939a4c601dec0f7007544380b3d7be65eb4f6"
+    },
+    {
+      "file": "evidence/03-提前提交失败.png",
+      "sha256": "70bccd0e8a13b46f99720fce134c959bdbc9d604ea9bdab432bcca1072799e9c"
+    },
+    {
+      "file": "evidence/04-修复后通过.png",
+      "sha256": "0e476abb1f14cbb43a9547d220f9eb22942d2343efd62a029f3f341e5ff7f839"
+    },
+    {
+      "file": "evidence/05-数据库核验.png",
+      "sha256": "01f5926e4650b4c429f720d3fe12fc74ecfd9d7afaccb46fc22a13af06471195"
+    },
+    {
+      "file": "evidence/06-同ID冲突.png",
+      "sha256": "3f935e739a52727c59b4f53c115a6debbeb71485b71ba2be6bffc96695a29bcd"
+    },
+    {
+      "file": "evidence/30feb27a7acc4c818482af90765fa3f3-student_atomicity.html",
+      "sha256": "7fd453a829dfb648042633d7c7f50549ead38b65f4d52861fc84a5127bf34cca"
+    },
+    {
+      "file": "evidence/30feb27a7acc4c818482af90765fa3f3-student_atomicity.json",
+      "sha256": "66e183d9a74836a66a673177a7ab32a5bce083d5860d06bbc3456c806a7efb45"
+    },
+    {
+      "file": "evidence/379f645fa0b04b17805c8c02e7cb556d-start.html",
+      "sha256": "e7214036dd48bfde14f4b0399744db37a86869ec789d6eb98234d476180976a1"
+    },
+    {
+      "file": "evidence/379f645fa0b04b17805c8c02e7cb556d-start.json",
+      "sha256": "78fc8e5bba906304f60097b0072ad732bde0e0726a1875596379e5d3a0263a94"
+    },
+    {
+      "file": "evidence/9644383633df4024a517ab7a31aa94a9-environment.html",
+      "sha256": "19432dc278441eaddba99b1d0bfbecda1ce9ea13b7f3ba89fc293ea9545094cb"
+    },
+    {
+      "file": "evidence/9644383633df4024a517ab7a31aa94a9-environment.json",
+      "sha256": "eaaae742820187e9dea303ec7b3429e53856bf5a3817abb22003f0ae02409dc0"
+    },
+    {
+      "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.html",
+      "sha256": "7268e757ca6c816bf786a7d9bd7af359ac481662d015c8291b68fac3248285eb"
+    },
+    {
+      "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.json",
+      "sha256": "f8e42b504e44828028799414a6dc982e41a046248b50f60539ea1ed62549c580"
+    },
+    {
+      "file": "screenshots/00-实验环境.png",
+      "sha256": "f0bd29e1c82ecc603611821375a8c589c59a27f5e5d289514e710360218ff3e2"
+    },
+    {
+      "file": "screenshots/01-身份登记.png",
+      "sha256": "b6e3d257e8e0778166875f17e476ad40e79687d8725c8734b54ab427ea22120a"
+    },
+    {
+      "file": "screenshots/02-主流程结果.png",
+      "sha256": "adce77246135bd4c6a3eecdff76939a4c601dec0f7007544380b3d7be65eb4f6"
+    },
+    {
+      "file": "screenshots/03-提前提交失败.png",
+      "sha256": "70bccd0e8a13b46f99720fce134c959bdbc9d604ea9bdab432bcca1072799e9c"
+    },
+    {
+      "file": "screenshots/04-修复后通过.png",
+      "sha256": "0e476abb1f14cbb43a9547d220f9eb22942d2343efd62a029f3f341e5ff7f839"
+    },
+    {
+      "file": "screenshots/05-数据库核验.png",
+      "sha256": "01f5926e4650b4c429f720d3fe12fc74ecfd9d7afaccb46fc22a13af06471195"
+    },
+    {
+      "file": "screenshots/06-同ID冲突.png",
+      "sha256": "3f935e739a52727c59b4f53c115a6debbeb71485b71ba2be6bffc96695a29bcd"
+    },
+    {
+      "file": "student_atomicity.py",
+      "sha256": "48a788303e54d67267c4d068c3838f0b09c01691be6c0132d4c116112c2b9903"
+    },
+    {
+      "file": "实验04报告_2410311322.pdf",
+      "sha256": "b6db1476d56535e5b2d49ccfd0475d215f3e2903db92ade4fc955f850461d2af"
+    },
+    {
+      "file": "陶志杰-实验4-2410311322.docx",
+      "sha256": "c74d256ff62b348d260fa21ce5b207bb872ac753989941382671d13a38da7804"
+    },
+    {
+      "file": "预测原稿.md",
+      "sha256": "69d9dcf574ee92df93456cd81e40e94f8889772180121fcd5000d03ab80d560f"
+    }
+  ],
+  "runs": [
+    {
+      "file": "evidence/01424c14fc06496d98c08baa77020ab2-student_atomicity.json",
+      "sha256": "5ea7e9538425076a4abf049b2fec46a89efa3919528716c1e30e6ce86ee9f505",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "01424c14fc06496d98c08baa77020ab2",
+        "captured_at": "2026-11-04T03:13:05.959792+00:00",
+        "stage": "student_atomicity"
+      }
+    },
+    {
+      "file": "evidence/30feb27a7acc4c818482af90765fa3f3-student_atomicity.json",
+      "sha256": "66e183d9a74836a66a673177a7ab32a5bce083d5860d06bbc3456c806a7efb45",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "30feb27a7acc4c818482af90765fa3f3",
+        "captured_at": "2026-11-04T03:12:38.374988+00:00",
+        "stage": "student_atomicity"
+      }
+    },
+    {
+      "file": "evidence/9644383633df4024a517ab7a31aa94a9-environment.json",
+      "sha256": "eaaae742820187e9dea303ec7b3429e53856bf5a3817abb22003f0ae02409dc0",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "9644383633df4024a517ab7a31aa94a9",
+        "captured_at": "2026-11-04T03:13:28.015225+00:00",
+        "stage": "environment"
+      }
+    },
+    {
+      "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.json",
+      "sha256": "f8e42b504e44828028799414a6dc982e41a046248b50f60539ea1ed62549c580",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "f91e55ac90c34492b7155c0d586e770c",
+        "captured_at": "2026-11-04T03:12:19.776057+00:00",
+        "stage": "verify"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "evidence/00-实验环境.png",
+      "sha256": "f0bd29e1c82ecc603611821375a8c589c59a27f5e5d289514e710360218ff3e2"
+    },
+    {
+      "file": "evidence/01-身份登记.png",
+      "sha256": "b6e3d257e8e0778166875f17e476ad40e79687d8725c8734b54ab427ea22120a"
+    },
+    {
+      "file": "evidence/02-主流程结果.png",
+      "sha256": "adce77246135bd4c6a3eecdff76939a4c601dec0f7007544380b3d7be65eb4f6"
+    },
+    {
+      "file": "evidence/03-提前提交失败.png",
+      "sha256": "70bccd0e8a13b46f99720fce134c959bdbc9d604ea9bdab432bcca1072799e9c"
+    },
+    {
+      "file": "evidence/04-修复后通过.png",
+      "sha256": "0e476abb1f14cbb43a9547d220f9eb22942d2343efd62a029f3f341e5ff7f839"
+    },
+    {
+      "file": "evidence/05-数据库核验.png",
+      "sha256": "01f5926e4650b4c429f720d3fe12fc74ecfd9d7afaccb46fc22a13af06471195"
+    },
+    {
+      "file": "evidence/06-同ID冲突.png",
+      "sha256": "3f935e739a52727c59b4f53c115a6debbeb71485b71ba2be6bffc96695a29bcd"
+    }
+  ],
+  "status": "pending_teacher_screenshot_review",
+  "note": "学生生成清单不等于验收通过；教师须用包外复核记录逐张确认可见学号与运行标识。"
+}

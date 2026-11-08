@@ -1,0 +1,52 @@
+{
+  "run_id": "677a780d3ecc",
+  "database": "D:\\mumu\\work\\data\\state\\runs\\677a780d3ecc\\events.sqlite",
+  "source_sha256": "516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc",
+  "database_sha256": "448312a4878227cb193396fe349ebc9f707229876be1c7a646f8f519157d8367",
+  "stats_sha256": "d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c",
+  "final_offset": 20002,
+  "source_rows": 20000,
+  "demo_event_ids": {
+    "recovered": "increment-new",
+    "late": "increment-late"
+  },
+  "initial_inserted": 20000,
+  "duplicate_inserted": 0,
+  "failure_injected": true,
+  "rows_after_failure": 20000,
+  "offset_before": 20000,
+  "offset_after_failure": 20000,
+  "recovered_inserted": 1,
+  "late_inserted": 1,
+  "final_rows": 20002,
+  "late_policy": "accept and recompute historical aggregate; no watermark implemented",
+  "aggregate": [
+    {
+      "service": "assistant",
+      "requests": 14009,
+      "input_tokens": 12633388,
+      "output_tokens": 4310320
+    },
+    {
+      "service": "batch",
+      "requests": 2023,
+      "input_tokens": 1816567,
+      "output_tokens": 616515
+    },
+    {
+      "service": "search",
+      "requests": 3970,
+      "input_tokens": 3568992,
+      "output_tokens": 1219714
+    }
+  ],
+  "semantics": "single-database transactional effect with event_id deduplication; not global exactly-once",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "04",
+    "run_id": "f91e55ac90c34492b7155c0d586e770c",
+    "captured_at": "2026-11-04T03:12:19.776057+00:00",
+    "stage": "replay"
+  }
+}
