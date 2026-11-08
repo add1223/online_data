@@ -1,0 +1,18 @@
+﻿diff --git "a/.\\outputs\\lab05\\intelligence_before.py" "b/.\\coursekit\\intelligence.py"
+index 97bec1b..14c269f 100644
+--- "a/.\\outputs\\lab05\\intelligence_before.py"
++++ "b/.\\coursekit\\intelligence.py"
+@@ -263,7 +263,12 @@ def search(question: str, role: str = "public", k: int = DEFAULT_K, method: str
+         raise ValueError("Unknown retrieval method")
+     index = load_index() if index is None else index
+     # Filter BEFORE ranking, so private hits cannot occupy public top-k or reach the generator.
+-    allowed = [i for i, c in enumerate(index["chunks"]) if role == "internal" or c["visibility"] == "public"]
++    # 本人改动：先限定允许的可见性集合，再按角色筛选；未知标签一律不进入候选集。
++    allowed = [
++        i for i, c in enumerate(index["chunks"])
++        if c["visibility"] in {"public", "internal"}
++        and (role == "internal" or c["visibility"] == "public")
++    ]
+     if not allowed:
+         return []
+     query_counts = Counter(terms(question))

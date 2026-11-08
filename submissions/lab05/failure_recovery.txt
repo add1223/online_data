@@ -1,0 +1,26 @@
+# 实验 05 故障与恢复记录
+
+- 学号：2410311322
+- 实验：05
+- 运行方式：`capture --lab 05 --stage probe-block-02`
+- run_id：79dccc94fa8f42aabf821f7c7b3998a0
+
+## 真实失败
+
+在临时语料副本中建好索引后，只向源文件末尾追加一个空行，再调用 `validate_index(source, target)`。
+
+```text
+EXPECTED_FAILURE 源文档已变化，旧索引拒绝服务；重新运行 lab05
+```
+
+原因：索引血缘记录的是源文件的 SHA-256。追加空行改变了字节，即使规则含义没有变化，旧索引也被判定为过期。这个策略是保守的：宁可要求重建，也不让旧索引继续回答新语料。
+
+## 恢复
+
+在同一个临时目录重新执行 `build_index(source, target)`，生成新索引。
+
+```text
+version_changed= True
+```
+
+新旧索引的 `index_version` 不同，说明恢复不是手改 manifest，而是按数据依赖重新构建。不能修改 `knowledge.manifest.json` 里的哈希来绕过，否则证据链就断了。

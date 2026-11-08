@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "05",
+    "run_id": "79dccc94fa8f42aabf821f7c7b3998a0",
+    "captured_at": "2026-11-04T09:32:19.449232+00:00",
+    "stage": "probe-block-02"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab05\\evidence_probe_02.py"
+  ],
+  "exit_code": 0,
+  "stdout": "EXPECTED_FAILURE 源文档已变化，旧索引拒绝服务；重新运行 lab05\nversion_changed= True\n",
+  "stderr": ""
+}
