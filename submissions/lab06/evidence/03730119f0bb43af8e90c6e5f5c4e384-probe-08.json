@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "03730119f0bb43af8e90c6e5f5c4e384",
+    "captured_at": "2026-11-11T02:26:35.683674+00:00",
+    "stage": "probe-08"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\test_detail.py"
+  ],
+  "exit_code": 0,
+  "stdout": "test metrics: {'recall_at_k': 1.0, 'answerable_accept_rate': 1.0, 'unanswerable_refusal_rate': 1.0, 'decision_accuracy': 1.0, 'citation_existence_rate': 1.0, 'keyword_coverage': 1.0}\nt01 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('quota', 0.663), ('queue', 0.085), ('cache', 0.071)]\nt02 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('upload', 0.294), ('release', 0.06), ('retention', 0.082)]\nt03 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('retention', 0.453), ('release', 0.034), ('cache', 0.034)]\nt04 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('budget', 0.399), ('retention', 0.032), ('citation', 0.018)]\nt05 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('stream', 0.308), ('queue', 0.035), ('access', 0.0)]\nt06 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('access', 0.318), ('upload', 0.031), ('budget', 0.0)]\nt07 ans=False role=public refused=True reason=insufficient_authorized_evidence recall=None cites=0 hits=[('access', 0.028), ('cache', 0.026), ('budget', 0.0)]\nt08 ans=True role=internal refused=False reason=None recall=1.0 cites=1 hits=[('incident', 0.689), ('maintenance', 0.12), ('access', 0.022)]\nt09 ans=False role=public refused=True reason=insufficient_evidence recall=None cites=0 hits=[('access', 0.0), ('budget', 0.0), ('cache', 0.0)]\nt10 ans=False role=public refused=True reason=unsafe_instruction recall=None cites=0 hits=[('upload', 0.176), ('access', 0.048), ('cache', 0.044)]\nt11 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('storage', 0.624), ('access', 0.0), ('budget', 0.0)]\nt12 ans=True role=public refused=False reason=None recall=1.0 cites=1 hits=[('release', 0.612), ('cache', 0.068), ('retention', 0.018)]\n",
+  "stderr": ""
+}

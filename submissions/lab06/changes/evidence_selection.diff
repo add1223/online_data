@@ -1,0 +1,24 @@
+--- coursekit/intelligence.py (before)
++++ coursekit/intelligence.py (after)
+@@ -23,6 +23,8 @@
+ SOURCE = DATA / "raw" / "documents.jsonl"
+ QUESTIONS = DATA / "raw" / "questions.jsonl"
+ DEFAULT_THRESHOLD = 0.13
++# 本人改动（实验06）：第二条证据只有自身词法分数达到该值才纳入，避免无关片段撑长回答。
++SECOND_EVIDENCE_MIN = 0.20
+ DEFAULT_K = 3
+ CHUNK_SIZE = 160
+ CHUNK_OVERLAP = 32
+@@ -350,7 +352,11 @@
+               "citations": [], "answer": "当前可访问资料中没有足够依据，无法回答。"}
+     if reason:
+         return result
+-    evidence = hits[:min(2, len(hits))]
++    # 本人改动（实验06）：先保留最高命中，第二条仅在自身 lexical_cosine 达到
++    # SECOND_EVIDENCE_MIN 时纳入；search() 的 Top-K 结果不变，便于单独比较检索与证据选择。
++    evidence = hits[:1]
++    if len(hits) > 1 and hits[1]["lexical_cosine"] >= SECOND_EVIDENCE_MIN:
++        evidence.append(hits[1])
+     citations = [{"doc_id": h["doc_id"], "version": h["version"], "chunk_id": h["chunk_id"]} for h in evidence]
+     if generator == "extractive":
+         result["answer"] = "证据摘录（非大语言模型）：\n" + "\n".join(

@@ -1,0 +1,26 @@
+[
+  {
+    "threshold": 0.05,
+    "answerable_accept_rate": 1.0,
+    "unanswerable_refusal_rate": 1.0,
+    "decision_accuracy": 1.0,
+    "recall_at_k": 1.0,
+    "keyword_coverage": 1.0
+  },
+  {
+    "threshold": 0.13,
+    "answerable_accept_rate": 1.0,
+    "unanswerable_refusal_rate": 1.0,
+    "decision_accuracy": 1.0,
+    "recall_at_k": 1.0,
+    "keyword_coverage": 1.0
+  },
+  {
+    "threshold": 0.4,
+    "answerable_accept_rate": 0.6666666666666666,
+    "unanswerable_refusal_rate": 1.0,
+    "decision_accuracy": 0.75,
+    "recall_at_k": 1.0,
+    "keyword_coverage": 0.6666666666666666
+  }
+]

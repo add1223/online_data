@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "83fe70a8f9114759a520dbd0d07b5bda",
+    "captured_at": "2026-11-11T02:23:01.336013+00:00",
+    "stage": "environment"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    "-c",
+    "import sys,platform; print(sys.version); print(sys.executable); print(platform.platform())"
+  ],
+  "exit_code": 0,
+  "stdout": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]\nD:\\mumu\\work\\.venv\\Scripts\\python.exe\nWindows-11-10.0.26200-SP0\n",
+  "stderr": ""
+}

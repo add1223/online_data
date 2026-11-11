@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "9e881a922f4d49a88950fff188200a47",
+    "captured_at": "2026-11-11T02:23:54.155313+00:00",
+    "stage": "probe-03"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\threshold_detail.py"
+  ],
+  "exit_code": 0,
+  "stdout": "d01 answerable=True top=quota score=0.627638 refused@0.13=False\nd02 answerable=True top=upload score=0.649098 refused@0.13=False\nd03 answerable=True top=retention score=0.606680 refused@0.13=False\nd04 answerable=True top=budget score=0.390726 refused@0.13=False\nd05 answerable=False top=quota score=0.034087 refused@0.13=True\nd06 answerable=True top=maintenance score=0.628293 refused@0.13=False\nd07 answerable=False top=access score=0.000000 refused@0.13=True\nd08 answerable=False top=citation score=0.103037 refused@0.13=True\nd09 answerable=True top=cache score=0.332905 refused@0.13=False\nd10 answerable=True top=citation score=0.460929 refused@0.13=False\nd11 answerable=True top=upload score=0.293323 refused@0.13=False\nd12 answerable=True top=queue score=0.554795 refused@0.13=False\n\n--- 判定发生变化的题 ---\nd04 score=0.390726 refused: 0.05=False 0.13=False 0.40=True question=单次请求最多输出多少token，超时是多少秒？\nd09 score=0.332905 refused: 0.05=False 0.13=False 0.40=True question=缓存键应包含哪些信息？\nd11 score=0.293323 refused: 0.05=False 0.13=False 0.40=True question=资料删除时应处理哪些副本，缓存如何更新？\n",
+  "stderr": ""
+}

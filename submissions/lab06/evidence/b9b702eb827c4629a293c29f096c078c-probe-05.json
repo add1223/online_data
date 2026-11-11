@@ -1,0 +1,45 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "b9b702eb827c4629a293c29f096c078c",
+    "captured_at": "2026-11-11T02:25:06.429377+00:00",
+    "stage": "probe-05"
+  },
+  "result": null,
+  "artifacts": [
+    {
+      "file": "outputs/lab06/evaluation_dev_extractive_after.json",
+      "sha256": "b05b41f4bfd89769a46d93ac8db62a8b4802eccadef8eeb7e803654d224892fe",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "b9b702eb827c4629a293c29f096c078c",
+        "captured_at": "2026-11-11T02:25:06.429377+00:00",
+        "stage": "probe-05"
+      }
+    },
+    {
+      "file": "outputs/lab06/evidence_selection_cases.json",
+      "sha256": "c67544fa6255beefe8743a60f16b9e7564bcd9e21edda3313906c66dc43e408b",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "b9b702eb827c4629a293c29f096c078c",
+        "captured_at": "2026-11-11T02:25:06.429377+00:00",
+        "stage": "probe-05"
+      }
+    }
+  ],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\evidence_probe_03.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"label\": \"单来源-d09\", \"refused\": false, \"n_citations\": 1, \"citations\": [\"cache@v1:0-69\"], \"answer_len\": 99, \"answer\": \"证据摘录（非大语言模型）： | [cache@v1:0-69] 回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。\"}\n{\"label\": \"单来源-d02\", \"refused\": false, \"n_citations\": 1, \"citations\": [\"upload@v1:0-70\"], \"answer_len\": 101, \"answer\": \"证据摘录（非大语言模型）： | [upload@v1:0-70] 资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。\"}\n{\"label\": \"多来源-d11\", \"refused\": false, \"n_citations\": 2, \"citations\": [\"upload@v1:0-70\", \"cache@v1:0-69\"], \"answer_len\": 187, \"answer\": \"证据摘录（非大语言模型）： | [upload@v1:0-70] 资料上传要求：仅上传获得授权的教学资料。上传前删除姓名、手机号码、身份证号等个人信息。原始资料保留30天，删除请求须同时处理索引副本与缓存。 | [cache@v1:0-69] 回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。\"}\n{\"recall_at_k\": 1.0, \"answerable_accept_rate\": 1.0, \"unanswerable_refusal_rate\": 1.0, \"decision_accuracy\": 1.0, \"citation_existence_rate\": 1.0, \"keyword_coverage\": 1.0}\n",
+  "stderr": ""
+}
