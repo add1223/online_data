@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab06/four_cases.json",
+  "sha256": "66a7e6e809644a77f9a3e11ff06e9590ba804bf20f0d559928e82039f5749ae2",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "3396269e09eb46a69d4250bbc64cb24b",
+    "captured_at": "2026-11-11T02:31:21.042231+00:00",
+    "stage": "probe-block-01b"
+  }
+}

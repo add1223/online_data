@@ -4,8 +4,8 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "06",
-    "run_id": "be0dbc20005949779b3f88d5cc614528",
-    "captured_at": "2026-11-11T02:29:34.687032+00:00",
+    "run_id": "dc73a288d244418aa8597511d4141c7b",
+    "captured_at": "2026-11-11T02:31:40.383199+00:00",
     "stage": "submission"
   },
   "report": {
@@ -26,14 +26,6 @@
       "sha256": "c67544fa6255beefe8743a60f16b9e7564bcd9e21edda3313906c66dc43e408b"
     },
     {
-      "file": "artifacts/four_cases.json",
-      "sha256": "239d19d8c974f2b8b36f14e68bb2470d8984d77da2d7234373602beee37653a7"
-    },
-    {
-      "file": "artifacts/threshold_sweep_dev.json",
-      "sha256": "13d8858532593f985138db42040ef6e535f2abbe732b77cefe1fbe870d76f2d0"
-    },
-    {
       "file": "changes/evaluation_dev_after.json",
       "sha256": "2e80017048cb45a6eda96ff7f8c470c2de5d97cd3e80e5a31583e6d9f5a058c5"
     },
@@ -52,6 +44,10 @@
     {
       "file": "changes/intelligence_changed.py",
       "sha256": "f26a8edf7a1c769ab8305049c247e269719acbb639f6c83637817155ef4b0608"
+    },
+    {
+      "file": "changes/pseudocode.md",
+      "sha256": "71ee1b598c00b18fadddd67f335add8bab0d6c7ebecaede9e8c57e87cf21b9c8"
     },
     {
       "file": "evidence/00-实验环境.png",
@@ -112,6 +108,22 @@
     {
       "file": "evidence/26b7011d6f61461a837fdb53a04990ed-probe-block-02.json",
       "sha256": "c7110f4792bf734d67ddd537b7e4029a56650b08154870d01e7ad6e92c7eb71b"
+    },
+    {
+      "file": "evidence/3396269e09eb46a69d4250bbc64cb24b-probe-block-01b.html",
+      "sha256": "5b636c7e5ad0051ecb3fd97755e145688cff541111d7744e8469c804eb83444e"
+    },
+    {
+      "file": "evidence/3396269e09eb46a69d4250bbc64cb24b-probe-block-01b.json",
+      "sha256": "36b372a932c60f0fad52646e32d06dc9352256d751ad59714e5e87ec19b6f902"
+    },
+    {
+      "file": "evidence/3b5a8ce0b1bf41d2b50ad2a47fcf18f0-probe-block-02b.html",
+      "sha256": "aef87c61d4897a0a464cc3c0d4ccc40f057a1926759bb494c392046dd962a284"
+    },
+    {
+      "file": "evidence/3b5a8ce0b1bf41d2b50ad2a47fcf18f0-probe-block-02b.json",
+      "sha256": "9d973d92a177d3576876da3ff78b4ce855c5f4deb17dd9548017cf21ebaf732d"
     },
     {
       "file": "evidence/54da2e09b3134d8aba5b4f23b116594f-evaluation.html",
@@ -226,8 +238,24 @@
       "sha256": "09f8e96f658311a61bc62fcee2e7d3dcfb850d6ec29f70830641ce58c8edd781"
     },
     {
+      "file": "evidence/four_cases.json",
+      "sha256": "66a7e6e809644a77f9a3e11ff06e9590ba804bf20f0d559928e82039f5749ae2"
+    },
+    {
+      "file": "evidence/four_cases.json.identity.json",
+      "sha256": "60201c45dec01821c10bd0c558fe7474d4724e715654e8ec9eefa51f193ccead"
+    },
+    {
       "file": "evidence/frozen_settings.json",
       "sha256": "f94fd3700f091ecee01d8e5e916ac335424e127d35fa5e2fc735057d7741dd4e"
+    },
+    {
+      "file": "evidence/threshold_sweep_dev.json",
+      "sha256": "13d8858532593f985138db42040ef6e535f2abbe732b77cefe1fbe870d76f2d0"
+    },
+    {
+      "file": "evidence/threshold_sweep_dev.json.identity.json",
+      "sha256": "ea0401468c06a9d5cb90b82bfa28fdad60555b70b5244af6fb981fda8cfcaad8"
     },
     {
       "file": "evidence_probe_01.py",
@@ -345,6 +373,30 @@
         "run_id": "26b7011d6f61461a837fdb53a04990ed",
         "captured_at": "2026-11-11T02:23:41.525716+00:00",
         "stage": "probe-block-02"
+      }
+    },
+    {
+      "file": "evidence/3396269e09eb46a69d4250bbc64cb24b-probe-block-01b.json",
+      "sha256": "36b372a932c60f0fad52646e32d06dc9352256d751ad59714e5e87ec19b6f902",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "3396269e09eb46a69d4250bbc64cb24b",
+        "captured_at": "2026-11-11T02:31:21.042231+00:00",
+        "stage": "probe-block-01b"
+      }
+    },
+    {
+      "file": "evidence/3b5a8ce0b1bf41d2b50ad2a47fcf18f0-probe-block-02b.json",
+      "sha256": "9d973d92a177d3576876da3ff78b4ce855c5f4deb17dd9548017cf21ebaf732d",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "3b5a8ce0b1bf41d2b50ad2a47fcf18f0",
+        "captured_at": "2026-11-11T02:31:22.311596+00:00",
+        "stage": "probe-block-02b"
       }
     },
     {
