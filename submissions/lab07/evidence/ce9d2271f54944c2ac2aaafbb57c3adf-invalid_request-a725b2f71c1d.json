@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "ce9d2271f54944c2ac2aaafbb57c3adf",
+    "captured_at": "2026-11-12T02:49:59.280323+00:00",
+    "stage": "invalid_request-a725b2f71c1d"
+  },
+  "result": {
+    "detail": "1 validation error:\n  {'type': 'literal_error', 'loc': ('body', 'role'), 'msg': \"Input should be 'public' or 'internal'\", 'input': 'administrator', 'ctx': {'expected': \"'public' or 'internal'\"}}\n\n  File \"D:\\mumu\\work\\coursekit\\service.py\", line 174, in ask_endpoint\n    POST /ask",
+    "passed": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "07",
+      "run_id": "ce9d2271f54944c2ac2aaafbb57c3adf",
+      "captured_at": "2026-11-12T02:49:59.280323+00:00",
+      "stage": "invalid_request-a725b2f71c1d"
+    },
+    "evidence_json_url": "/evidence-files/ce9d2271f54944c2ac2aaafbb57c3adf-invalid_request-a725b2f71c1d.json",
+    "evidence_html_url": "/evidence-files/ce9d2271f54944c2ac2aaafbb57c3adf-invalid_request-a725b2f71c1d.html"
+  },
+  "artifacts": []
+}

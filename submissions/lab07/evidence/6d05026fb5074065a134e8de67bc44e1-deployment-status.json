@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "6d05026fb5074065a134e8de67bc44e1",
+    "captured_at": "2026-11-12T02:50:55.450218+00:00",
+    "stage": "deployment-status"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab07\\deployment_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"python\": \"3.12.9\",\n \"platform\": \"Windows-11-10.0.26200-SP0\",\n \"cwd\": \"D:\\\\mumu\\\\work\",\n \"BDP_EXPERIMENT_ID\": \"07\",\n \"BDP_ROOT\": null,\n \"coursekit_root\": \"D:\\\\mumu\\\\work\",\n \"data_dir\": \"D:\\\\mumu\\\\work\\\\data\",\n \"outputs_dir\": \"D:\\\\mumu\\\\work\\\\outputs\",\n \"tcp_127.0.0.1_8000\": [\n  \"127.0.0.1\",\n  8000\n ],\n \"service_file\": \"D:\\\\mumu\\\\work\\\\coursekit\\\\service.py\",\n \"cache_capacity_line\": \"L118: if len(_CACHE) >= 256:\",\n \"whitelist_line\": \"L101: use_stats = normalized in {'查询实时服务统计', '各服务有多少请求', '查看平台请求统计'}\",\n \"docker_cli\": \"C:\\\\Program Files\\\\Docker\\\\Docker\\\\resources\\\\bin\\\\docker.EXE\"\n}\n",
+  "stderr": ""
+}

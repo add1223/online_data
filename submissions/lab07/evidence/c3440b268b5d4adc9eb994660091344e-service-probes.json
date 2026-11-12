@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "c3440b268b5d4adc9eb994660091344e",
+    "captured_at": "2026-11-12T02:50:06.798855+00:00",
+    "stage": "service-probes"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab07\\service_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"label\": \"health\", \"http_status\": 200, \"stage\": \"health-104547e4aa04\", \"status\": \"ready\", \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\", \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\"}\n{\"label\": \"quota-1\", \"http_status\": 200, \"stage\": \"ask-f64e6b0a2f7b\", \"role\": \"public\", \"cache_hit\": false, \"refused\": false, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [\"quota@v2:0-54\"], \"rows\": null}\n{\"label\": \"quota-2\", \"http_status\": 200, \"stage\": \"ask-1e245bd6054d\", \"role\": \"public\", \"cache_hit\": true, \"refused\": false, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [\"quota@v2:0-54\"], \"rows\": null}\n{\"label\": \"maint-internal-1\", \"http_status\": 200, \"stage\": \"ask-79c2b972dde0\", \"role\": \"internal\", \"cache_hit\": false, \"refused\": false, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [\"maintenance@v1:0-64\"], \"rows\": null}\n{\"label\": \"maint-public-1\", \"http_status\": 200, \"stage\": \"ask-d661dcfb8732\", \"role\": \"public\", \"cache_hit\": false, \"refused\": true, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [], \"rows\": null}\n{\"label\": \"maint-internal-2\", \"http_status\": 200, \"stage\": \"ask-cb46d947491d\", \"role\": \"internal\", \"cache_hit\": true, \"refused\": false, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [\"maintenance@v1:0-64\"], \"rows\": null}\n{\"label\": \"whitelist-new-phrase\", \"http_status\": 200, \"stage\": \"ask-d93546540b9b\", \"role\": \"public\", \"cache_hit\": false, \"refused\": false, \"tool\": \"service_stats\", \"data_version\": \"d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\", \"citations\": [], \"rows\": 3}\n{\"label\": \"whitelist-unsupported\", \"http_status\": 200, \"stage\": \"ask-c5c17a6d4dcd\", \"role\": \"public\", \"cache_hit\": false, \"refused\": false, \"tool\": null, \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\", \"citations\": [\"access@v1:0-84\"], \"rows\": null}\n{\"label\": \"stats\", \"http_status\": 200, \"stage\": \"stats-fa39f5bd3e8e\", \"data_version\": \"d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\", \"rows\": [{\"service\": \"assistant\", \"requests\": 14009, \"input_tokens\": 12633388, \"output_tokens\": 4310320}, {\"service\": \"batch\", \"requests\": 2023, \"input_tokens\": 1816567, \"output_tokens\": 616515}, {\"service\": \"search\", \"requests\": 3970, \"input_tokens\": 3568992, \"output_tokens\": 1219714}]}\n",
+  "stderr": ""
+}

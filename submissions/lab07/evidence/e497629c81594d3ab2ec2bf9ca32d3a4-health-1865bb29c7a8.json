@@ -1,0 +1,28 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "e497629c81594d3ab2ec2bf9ca32d3a4",
+    "captured_at": "2026-11-12T02:54:27.534427+00:00",
+    "stage": "health-1865bb29c7a8"
+  },
+  "result": {
+    "status": "ready",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "authentication": "simulated_role_loopback_only",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "07",
+      "run_id": "e497629c81594d3ab2ec2bf9ca32d3a4",
+      "captured_at": "2026-11-12T02:54:27.534427+00:00",
+      "stage": "health-1865bb29c7a8"
+    },
+    "evidence_json_url": "/evidence-files/e497629c81594d3ab2ec2bf9ca32d3a4-health-1865bb29c7a8.json",
+    "evidence_html_url": "/evidence-files/e497629c81594d3ab2ec2bf9ca32d3a4-health-1865bb29c7a8.html"
+  },
+  "artifacts": []
+}

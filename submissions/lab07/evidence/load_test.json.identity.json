@@ -1,0 +1,12 @@
+{
+  "file": "outputs/lab07/load_test.json",
+  "sha256": "aff1c1a3b2fac9747ee2b516a1beb05804187c4b3f9233d3d75cbf5f1e1ad6ee",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "34f9bda178b94c37a6e2509d663ba895",
+    "captured_at": "2026-11-12T02:54:47.632436+00:00",
+    "stage": "load_test"
+  }
+}

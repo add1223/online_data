@@ -97,7 +97,8 @@ def ask_payload(question: str, role: str = 'public') -> dict:
     student = require_identity()
     index = current_index()  # Validate before every cache lookup.
     normalized = ' '.join(question.split())
-    use_stats = normalized in {'查询实时服务统计', '各服务有多少请求'}
+    # 本人改动（实验07）：白名单增加一个固定只读统计短语，仍然没有任意SQL或参数注入面。
+    use_stats = normalized in {'查询实时服务统计', '各服务有多少请求', '查看平台请求统计'}
     stats = stats_payload(index) if use_stats else None
     key = cache_key(normalized, role, index['source_sha256'], index['index_version'],
                     stats_version=stats['data_version'] if stats else '',

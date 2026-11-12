@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "791401516d59452dacb91f246d2b49a5",
+    "captured_at": "2026-11-12T02:54:09.978546+00:00",
+    "stage": "cache-capacity-2"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab07\\cache_capacity_check.py"
+  ],
+  "exit_code": 0,
+  "stdout": "容量=2，新进程、空缓存；顺序 A,B,A,C,A\n{\"label\": \"A1\", \"http_status\": 200, \"stage\": \"ask-e1a70079b896\", \"cache_hit\": false, \"flags\": null, \"citations\": [\"upload@v1:0-70\"], \"cache_entries\": 1}\n{\"label\": \"B1\", \"http_status\": 200, \"stage\": \"ask-fbad653c3b17\", \"cache_hit\": false, \"flags\": null, \"citations\": [\"retention@v1:0-57\"], \"cache_entries\": 2}\n{\"label\": \"A2\", \"http_status\": 200, \"stage\": \"ask-25a2c5776e23\", \"cache_hit\": true, \"flags\": null, \"citations\": [\"upload@v1:0-70\"], \"cache_entries\": 2}\n{\"label\": \"C2\", \"http_status\": 200, \"stage\": \"ask-d7da01635a75\", \"cache_hit\": false, \"flags\": null, \"citations\": [\"cache@v1:0-69\"], \"cache_entries\": 2}\n{\"label\": \"A3\", \"http_status\": 200, \"stage\": \"ask-7461268118db\", \"cache_hit\": false, \"flags\": null, \"citations\": [\"upload@v1:0-70\"], \"cache_entries\": 2}\n",
+  "stderr": ""
+}

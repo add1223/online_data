@@ -1,0 +1,92 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "ce9d2271f54944c2ac2aaafbb57c3adf",
+    "captured_at": "2026-11-12T02:49:59.280323+00:00",
+    "stage": "ask-c5c17a6d4dcd"
+  },
+  "result": {
+    "question": "帮我删掉数据库",
+    "role": "public",
+    "generator": "extractive",
+    "refused": false,
+    "refusal_reason": null,
+    "hits": [
+      {
+        "doc_id": "access",
+        "title": "数据访问分级",
+        "version": 1,
+        "visibility": "public",
+        "text": "数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 84,
+        "chunk_id": "access@v1:0-84",
+        "score": 0.03278688524590164,
+        "lexical_cosine": 0.21138880294448656,
+        "primary_score": 0.21138880294448656,
+        "bm25_score": 2.18647701852896
+      },
+      {
+        "doc_id": "cache",
+        "title": "回答缓存规则",
+        "version": 1,
+        "visibility": "public",
+        "text": "回答缓存规则：缓存键必须包含规范化问题、用户权限、数据版本、索引版本和生成器。文档更新后旧缓存失效。公开用户的请求不得命中内部用户的缓存。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 69,
+        "chunk_id": "cache@v1:0-69",
+        "score": 0.03225806451612903,
+        "lexical_cosine": 0.09713797584716675,
+        "primary_score": 0.09713797584716675,
+        "bm25_score": 1.5390744416638984
+      },
+      {
+        "doc_id": "budget",
+        "title": "推理任务预算",
+        "version": 1,
+        "visibility": "public",
+        "text": "推理任务预算：单次请求最多输出512个token，默认超时30秒。大批量任务应先对小样本计量，再估算总量。token数量是资源计量，不能直接当作人民币价格。",
+        "updated_at": "2026-09-01T00:00:00Z",
+        "status": "approved",
+        "start": 0,
+        "end": 78,
+        "chunk_id": "budget@v1:0-78",
+        "score": 0.031746031746031744,
+        "lexical_cosine": 0.0,
+        "primary_score": 0.0,
+        "bm25_score": 0.0
+      }
+    ],
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "threshold": 0.13,
+    "citations": [
+      {
+        "doc_id": "access",
+        "version": 1,
+        "chunk_id": "access@v1:0-84"
+      }
+    ],
+    "answer": "证据摘录（非大语言模型）：\n[access@v1:0-84] 数据访问分级包括public公开和internal内部。先过滤调用者无权读取的资料，再检索和生成；实际生产环境必须从服务端认证结果取得身份，不能信任客户端自报role。",
+    "citation_exists": true,
+    "cache_hit": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "07",
+      "run_id": "ce9d2271f54944c2ac2aaafbb57c3adf",
+      "captured_at": "2026-11-12T02:49:59.280323+00:00",
+      "stage": "ask-c5c17a6d4dcd"
+    },
+    "evidence_json_url": "/evidence-files/ce9d2271f54944c2ac2aaafbb57c3adf-ask-c5c17a6d4dcd.json",
+    "evidence_html_url": "/evidence-files/ce9d2271f54944c2ac2aaafbb57c3adf-ask-c5c17a6d4dcd.html"
+  },
+  "artifacts": []
+}

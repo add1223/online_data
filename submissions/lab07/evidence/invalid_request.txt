@@ -1,0 +1,36 @@
+实验 07 非法请求与恢复记录
+学号 2410311322　实验/项目 07　日期 2026-11-12
+
+一、非法 role 请求
+
+请求方法与地址：POST http://127.0.0.1:8000/ask
+请求体：{"question": "学生配额是多少？", "role": "administrator"}
+
+HTTP 状态：422
+响应体（节选）：
+{
+  "detail": "1 validation error:\n  {'type': 'literal_error', 'loc': ('body', 'role'),
+             'msg': \"Input should be 'public' or 'internal'\", 'input': 'administrator',
+             'ctx': {'expected': \"'public' or 'internal'\"}}\n\n  File \"D:\\mumu\\work\\coursekit\\service.py\", line 174, in ask_endpoint\n    POST /ask",
+  "passed": false
+}
+
+说明：AskRequest.role 的类型是 Literal['public', 'internal']，Pydantic 在进入处理函数前就拒绝了该请求。
+服务没有崩溃，其他路由继续可用。失败同样保存了本次身份一致的 JSON/HTML：
+- 服务端证据 run_id ce9d2271f54944c2ac2aaafbb57c3adf，stage invalid_request-a725b2f71c1d
+- 客户端取证 run_id 0249fdc586cb49f69efb3a15b6499082，stage failure-422
+
+二、错误计数变化
+
+失败前：/metrics 的 errors=0，requests=32
+失败后：errors=1，requests=34（含一次 /ask 与一次 /metrics）
+本次故意失败不计入 20 请求业务测试，20 请求验收单独记录在 run_id 34f9bda178b94c37a6e2509d663ba895。
+
+三、恢复请求
+
+恢复操作：把 role 改回合法值 public，问题不变。
+HTTP 状态：200
+refused=false，cache_hit=true，citations=[quota]
+恢复后 /metrics：errors=1，requests=36
+
+说明：errors 保持为 1，说明 422 只增加一次错误计数，恢复请求没有产生新的错误；服务在同一进程内继续处理请求，无需重启。客户端取证 run_id a09d6bf06c11465cb6f0cc338b0f8529，stage failure-422-recovered。

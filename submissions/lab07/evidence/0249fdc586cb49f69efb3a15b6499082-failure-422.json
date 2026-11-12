@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "07",
+    "run_id": "0249fdc586cb49f69efb3a15b6499082",
+    "captured_at": "2026-11-12T02:50:24.294998+00:00",
+    "stage": "failure-422"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab07\\invalid_request.py"
+  ],
+  "exit_code": 0,
+  "stdout": "status 422\n{\"detail\":\"1 validation error:\\n  {'type': 'literal_error', 'loc': ('body', 'role'), 'msg': \\\"Input should be 'public' or 'internal'\\\", 'input': 'administrator', 'ctx': {'expected': \\\"'public' or 'internal'\\\"}}\\n\\n  File \\\"D:\\\\mumu\\\\work\\\\coursekit\\\\service.py\\\", line 174, in ask_endpoint\\n    POST /ask\",\"passed\":false,\"_evidence\":{\"schema_version\":1,\"student_id\":\"2410311322\",\"experiment_id\":\"07\",\nserver errors 1 requests 34\n",
+  "stderr": ""
+}
