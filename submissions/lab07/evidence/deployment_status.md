@@ -13,8 +13,7 @@
 | 数据目录 | D:\mumu\work\data |
 | 输出目录 | D:\mumu\work\outputs |
 | 监听地址 | 127.0.0.1:8000（仅本机回环） |
-| 服务进程 | uvicorn 运行 coursekit.service:app |
-| 监听 PID | 23128（恢复默认容量后的进程；容量观察前为 17144） |
+| 服务进程 | uvicorn 运行 coursekit.service:app（进程号随重启变化，以 /health 为可用性判据） |
 | 索引版本 | e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb |
 | 数据版本 | 386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b |
 | Docker CLI | 已安装（C:\Program Files\Docker\Docker\resources\bin\docker.EXE），本章未使用容器路径 |
@@ -38,7 +37,7 @@ $env:BDP_EXPERIMENT_ID = '07'
 ## 3. 进程、路径与端口
 
 - 进程：Python 进程内运行 FastAPI 应用，Uvicorn 负责监听端口与 ASGI 调度。文件存在不等于服务启动，只有 `Uvicorn running on http://127.0.0.1:8000` 且 `/health` 返回 ready 才算可用。
-- 地址与端口：宿主机回环 127.0.0.1:8000。`Get-NetTCPConnection -LocalPort 8000 -State Listen` 显示 LocalAddress 127.0.0.1、OwningProcess 23128。
+- 地址与端口：宿主机回环 127.0.0.1:8000。运行时用 `Get-NetTCPConnection -LocalPort 8000 -State Listen` 核对 LocalAddress 为 127.0.0.1，且端口处于监听状态。进程号每次重启都会变，本报告不把 PID 作为验收依据。
 - 路由：`/health`、`/ask`、`/stats`、`/metrics`、`/docs`、`/evidence`，以及下载证据的 `/evidence-files/{filename}`。路由不是磁盘文件。
 - 路径：`BDP_ROOT` 未设置时，`common.py` 以项目根 D:\mumu\work 为基准定位 data 与 outputs。容器路径下必须显式设置 `BDP_ROOT` 指向容器内挂载点，否则会去找不存在的 Windows 绝对路径。
 
