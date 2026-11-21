@@ -1,0 +1,42 @@
+﻿diff --git a/coursekit/governance.py b/coursekit/governance.py
+index c441b2e..52e1aae 100644
+--- a/coursekit/governance.py
++++ b/coursekit/governance.py
+@@ -39,6 +39,28 @@ def identity_evidence_check():
+             'scope': '系统证据归属检查；截图、个人解释与最终评分由教师另行复核。'}
+ 
+ 
++def silver_lineage_check(manifest_path=None, parquet_path=None, latest_path=None):
++    """Verify silver Parquet bytes, its manifest and the latest lab04 run agree."""
++    manifest_path = DATA / 'manifests/silver.json' if manifest_path is None else Path(manifest_path)
++    parquet_path = DATA / 'silver/events.parquet' if parquet_path is None else Path(parquet_path)
++    latest_path = DATA / 'state/latest.json' if latest_path is None else Path(latest_path)
++    manifest = read_json(manifest_path)
++    latest = read_json(latest_path)
++    actual = sha256(parquet_path)
++    require_check(manifest.get('silver_sha256') == actual,
++                  'Silver Parquet hash does not match data/manifests/silver.json (rebuild silver and downstream runs)')
++    require_check(latest.get('source_sha256') == actual,
++                  'latest.json source_sha256 does not match silver Parquet (lab04 was not rerun after silver change)')
++    import pyarrow.parquet as parquet
++    rows = parquet.read_table(parquet_path).num_rows
++    require_check(manifest.get('rows') == rows, 'Silver Parquet row count does not match manifest')
++    return {'silver_sha256': actual, 'manifest_silver_sha256': manifest.get('silver_sha256'),
++            'latest_source_sha256': latest.get('source_sha256'), 'rows': rows,
++            'manifest_rows': manifest.get('rows'), 'contract_version': manifest.get('contract_version'),
++            'latest_run_id': latest.get('run_id'),
++            'scope': '核对silver字节、manifest与实验04 latest指针；不验证上游来源授权。'}
++
++
+ def validate_replay_state():
+     latest = read_json(DATA / 'state/latest.json')
+     report = read_evidence(OUT / 'lab04/replay.json', lab='04')
+@@ -236,7 +258,7 @@ def lab08() -> dict:
+     for name, operation in [("identity_evidence", identity_evidence_check), ("artifact_integrity", manifest_check), ("permission_boundary", permission_check),
+                             ("injection_quarantine", injection_check), ("version_and_cache", version_check),
+                             ("replay_and_rollback", validate_replay_state), ("frozen_test_evaluation", evaluation_check),
+-                            ("http_service_evidence", service_check)]:
++                            ("http_service_evidence", service_check), ("silver_lineage", silver_lineage_check)]:
+         check(name, operation)
+     passed = all(row["passed"] for row in checks)
+     report = {"created_at": datetime.now(timezone.utc).isoformat(), "release_ready": passed, "serving_generator": "extractive",

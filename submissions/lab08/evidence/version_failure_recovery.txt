@@ -1,0 +1,39 @@
+实验 08 版本失败与恢复记录
+学号 2410311322　实验 08　时间 2026-11-21
+
+一、源文件变化 → 旧索引失败 → 重建成功
+
+操作：把 data/raw/documents.jsonl 复制到临时目录，建立索引；向副本末尾追加一个换行字节，再用旧索引验证。
+主工作区文件未改动。
+
+实际输出（run_id 0ce7fd6223ef4d1e846c858732f843da，stage probe-block-01）：
+EXPECTED_FAILURE: 源文档已变化，旧索引拒绝服务；重新运行 lab05
+RECOVERED: 6dedc88bb5d1f7e4d6121741adfb6e6b40efb3c12c6ce355cf95c4b013ff685d
+
+说明：validate_index 重新计算源文件 SHA256，与索引中记录的 source_sha256 不一致时抛 StaleIndexError。
+仅追加一个换行也会被拒绝，说明检查的是字节而不是语义。重建索引后得到新的 index_version，恢复可用。
+
+二、门禁中的版本与缓存检查（八项基线的 version_and_cache）
+
+- stale_rejected = true
+- tampered_rejected = true
+- old_index_version = e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb
+- new_index_version = d87d69955bb9eb72b4921b1358028672e145ef089cfe8ede4c0575cc710be534
+- cache_keys（旧版 / 新版 / 新版 internal）：
+  d66deefd13d63cf3267dd4395b5b481577e86862ec2e5a441b99d4f478a6e0c8
+  e514778f563f383e5b3a2a5866b52138c0716149722339614a2af507788cdd9d
+  88a0441fb99220e4948580bb03ecf51aa038c0ea6a1df7749141dcce19ccd54a
+
+说明：临时语料加入 quota v3（180 分钟）后源哈希变化，旧索引被拒绝；重建后 quota 只剩 v3。
+三个缓存键分别对应旧版 public、新版 public、新版 internal，互不相同，说明版本与权限都进入缓存身份。
+随后向索引 JSON 末尾追加一个空格，再次验证哈希，仍被拒绝。
+
+三、为什么这既是保证也是成本
+
+保证：任何字节变化（包括空白）都会使旧索引拒绝服务，避免“数据已变但仍在回答旧内容”。
+成本：换行、空格或格式调整也会触发重建与下游重跑；发布流程必须按依赖顺序执行，不能只改文件后继续使用旧评价和旧 HTTP 证据。
+
+四、范围
+
+本记录只覆盖本机临时副本上的索引版本检查，不涉及真实攻击者同时篡改数据与 manifest 的场景。
+哈希只证明字节一致性，不证明来源授权或发布者身份。

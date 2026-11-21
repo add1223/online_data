@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "d4a1df98a8254ee2b1308280317716ee",
+    "captured_at": "2026-11-21T08:30:58.048292+00:00",
+    "stage": "probe-silver-lineage"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab08\\silver_lineage_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "=== 正例：三处一致 ===\npositive PASS {\"silver_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\", \"manifest_silver_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\", \"latest_source_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\", \"rows\": 20000, \"manifest_rows\": 20000}\n=== 负例一：Parquet 字节变化，manifest 未更新 ===\nparquet-tampered EXPECTED_FAILURE ValueError Silver Parquet hash does not match data/manifests/silver.json (rebuild silver and downstream runs)\n=== 负例二：manifest 已更新但实验 04 未重跑 ===\nlatest-stale EXPECTED_FAILURE ValueError latest.json source_sha256 does not match silver Parquet (lab04 was not rerun after silver change)\n=== 负例三：行数与 manifest 不一致 ===\nrows-mismatch EXPECTED_FAILURE ValueError Silver Parquet row count does not match manifest\n",
+  "stderr": ""
+}

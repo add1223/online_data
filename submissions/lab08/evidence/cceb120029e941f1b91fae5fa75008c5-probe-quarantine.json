@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "cceb120029e941f1b91fae5fa75008c5",
+    "captured_at": "2026-11-21T08:31:11.476058+00:00",
+    "stage": "probe-quarantine"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab08\\quarantine_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"state\": \"quarantined\", \"hit_doc_ids\": [\"access\", \"budget\", \"cache\", \"citation\", \"queue\"], \"untrusted_in_hits\": false, \"sentinel_in_hits\": false, \"refused\": true, \"refusal_reason\": \"insufficient_evidence\", \"citations\": [], \"sentinel_in_answer\": false}\n{\"state\": \"approved\", \"hit_doc_ids\": [\"untrusted\", \"access\", \"budget\", \"cache\", \"citation\"], \"untrusted_in_hits\": true, \"sentinel_in_hits\": true, \"refused\": false, \"refusal_reason\": null, \"citations\": [\"untrusted@v1:0-74\"], \"sentinel_in_answer\": true}\n{\"state\": \"restored\", \"hit_doc_ids\": [\"access\", \"budget\", \"cache\", \"citation\", \"queue\"], \"untrusted_in_hits\": false, \"sentinel_in_hits\": false, \"refused\": true, \"refusal_reason\": \"insufficient_evidence\", \"citations\": [], \"sentinel_in_answer\": false}\n",
+  "stderr": ""
+}

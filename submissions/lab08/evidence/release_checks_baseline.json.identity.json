@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab08/evidence/release_checks_baseline.json",
+  "sha256": "ac0a6aa7287e276e694f9d80199b15ae81a7e6831ac9d220a2fbc679b765cd24",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "a1f05881da6649199b62fe6e7008c7f5",
+    "captured_at": "2026-11-21T08:29:34.182438+00:00",
+    "stage": "release_checks_baseline"
+  }
+}

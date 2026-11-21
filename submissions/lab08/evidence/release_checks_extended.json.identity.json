@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab08/evidence/release_checks_extended.json",
+  "sha256": "b542f8f55781b636f21a6d46827b5775314df3ebfb27b621d740aeabbd023069",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "2870c3e4dfb24be3b5d5fb797a27de56",
+    "captured_at": "2026-11-21T08:30:02.298625+00:00",
+    "stage": "release_checks_extended"
+  }
+}

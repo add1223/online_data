@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "ddaff60efa3344a79060bc517d8e3084",
+    "captured_at": "2026-11-21T08:32:41.671536+00:00",
+    "stage": "probe-version-cache"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab08\\version_cache_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"name\": \"version_and_cache\",\n \"passed\": true,\n \"evidence\": {\n  \"stale_rejected\": true,\n  \"tampered_rejected\": true,\n  \"old_index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\",\n  \"new_index_version\": \"d87d69955bb9eb72b4921b1358028672e145ef089cfe8ede4c0575cc710be534\",\n  \"cache_keys\": [\n   \"d66deefd13d63cf3267dd4395b5b481577e86862ec2e5a441b99d4f478a6e0c8\",\n   \"e514778f563f383e5b3a2a5866b52138c0716149722339614a2af507788cdd9d\",\n   \"88a0441fb99220e4948580bb03ecf51aa038c0ea6a1df7749141dcce19ccd54a\"\n  ]\n }\n}\n",
+  "stderr": ""
+}

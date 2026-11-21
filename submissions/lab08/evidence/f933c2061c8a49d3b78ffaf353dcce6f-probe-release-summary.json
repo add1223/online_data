@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "08",
+    "run_id": "f933c2061c8a49d3b78ffaf353dcce6f",
+    "captured_at": "2026-11-21T08:33:33.418293+00:00",
+    "stage": "probe-release-summary"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab08\\release_summary_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"baseline_run\": \"a1f05881da6649199b62fe6e7008c7f5\",\n \"baseline\": {\n  \"release_ready\": true,\n  \"passed_checks\": 8,\n  \"total_checks\": 8,\n  \"checks\": [\n   {\n    \"name\": \"identity_evidence\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"artifact_integrity\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"permission_boundary\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"injection_quarantine\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"version_and_cache\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"replay_and_rollback\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"frozen_test_evaluation\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"http_service_evidence\",\n    \"passed\": true\n   }\n  ]\n },\n \"extended_run\": \"2870c3e4dfb24be3b5d5fb797a27de56\",\n \"extended\": {\n  \"release_ready\": true,\n  \"passed_checks\": 9,\n  \"total_checks\": 9,\n  \"checks\": [\n   {\n    \"name\": \"identity_evidence\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"artifact_integrity\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"permission_boundary\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"injection_quarantine\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"version_and_cache\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"replay_and_rollback\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"frozen_test_evaluation\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"http_service_evidence\",\n    \"passed\": true\n   },\n   {\n    \"name\": \"silver_lineage\",\n    \"passed\": true\n   }\n  ]\n },\n \"silver_lineage\": {\n  \"silver_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\",\n  \"manifest_silver_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\",\n  \"latest_source_sha256\": \"516b3d78aab91c1487d9a24979eaef514c5acb7309d0d82a6688a762836634dc\",\n  \"rows\": 20000,\n  \"manifest_rows\": 20000,\n  \"contract_version\": 2,\n  \"latest_run_id\": \"677a780d3ecc\",\n  \"scope\": \"核对silver字节、manifest与实验04 latest指针；不验证上游来源授权。\"\n }\n}\n",
+  "stderr": ""
+}
