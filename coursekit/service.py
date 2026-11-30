@@ -11,6 +11,7 @@ import threading
 import time
 import uuid
 from collections import deque
+from pathlib import Path
 from typing import Literal
 
 import httpx
@@ -93,21 +94,78 @@ def stats_payload(index=None) -> dict:
             'index_version': index['index_version'], 'knowledge_data_version': index['source_sha256']}
 
 
+def diagnosis_payload(index=None) -> dict:
+    """项目09：读取本人新增的服务成本/错误率快照，并校验数据库与哈希。"""
+    index = current_index() if index is None else index
+    metrics_path = DATA / 'project' / 'service_metrics.json'
+    manifest_path = DATA / 'project' / 'service_metrics.manifest.json'
+    try:
+        snapshot = metrics_path.read_bytes()
+        manifest = read_json(manifest_path)
+    except FileNotFoundError as exc:
+        raise HTTPException(503, '缺少服务成本诊断快照，请运行 project/build_metrics.py') from exc
+    digest = hashlib.sha256(snapshot).hexdigest()
+    if manifest.get('metrics_sha256') != digest:
+        raise HTTPException(409, '诊断快照与清单哈希不一致；请重建诊断。')
+    latest = read_json(DATA / 'state/latest.json')
+    if (manifest.get('run_id') != latest.get('run_id')
+            or manifest.get('database_sha256') != latest.get('database_sha256')):
+        raise HTTPException(409, '诊断快照对应旧数据库运行；请重建诊断。')
+    if hashlib.sha256(Path(latest['database']).read_bytes()).hexdigest() != latest['database_sha256']:
+        raise HTTPException(409, '当前数据库字节与 latest 记录不一致。')
+    try:
+        metrics = json.loads(snapshot.decode('utf-8'))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise HTTPException(409, '诊断快照格式无效。') from exc
+    citations = []
+    for doc_id in metrics.get('rule_doc_ids', []):
+        for chunk in index.get('chunks', []):
+            if chunk.get('doc_id') == doc_id and chunk.get('visibility') == 'public':
+                citations.append({'doc_id': doc_id, 'version': chunk.get('version'),
+                                  'chunk_id': chunk.get('chunk_id')})
+                break
+    flagged = metrics.get('flagged_services', [])
+    rows = metrics.get('rows', [])
+    if flagged:
+        parts = []
+        for row in rows:
+            if row.get('service') in flagged:
+                parts.append(f"{row['service']} 错误率 {row['error_rate']:.2%}，"
+                             f"模拟成本 {row['estimated_cost_cny']:.2f} 元")
+        answer_text = ('按项目阈值 4%：' + '；'.join(parts)
+                       + '。阈值与单价来自本人项目配置，引用仅用于现行规则依据。')
+    else:
+        answer_text = '按项目阈值 4%，当前没有服务被标记为错误率异常。'
+    return {'tool': 'service_diagnosis', 'data_version': digest,
+            'run_id': metrics.get('run_id'), 'thresholds': metrics.get('thresholds'),
+            'rates_version': metrics.get('rates_version'), 'currency': metrics.get('currency'),
+            'rows': rows, 'flagged_services': flagged, 'citations': citations,
+            'answer': answer_text, 'index_version': index['index_version'],
+            'knowledge_data_version': index['source_sha256'],
+            'scope': '模拟单价与固定阈值；不是厂商账单，也不是生产告警。'}
+
+
 def ask_payload(question: str, role: str = 'public') -> dict:
     student = require_identity()
     index = current_index()  # Validate before every cache lookup.
     normalized = ' '.join(question.split())
     # 本人改动（实验07）：白名单增加一个固定只读统计短语，仍然没有任意SQL或参数注入面。
     use_stats = normalized in {'查询实时服务统计', '各服务有多少请求', '查看平台请求统计'}
-    stats = stats_payload(index) if use_stats else None
+    # 项目09：新增一个固定只读诊断短语，返回本人计算的成本/错误率快照。
+    use_diagnosis = normalized in {'查看服务成本诊断'}
+    diagnosis = diagnosis_payload(index) if use_diagnosis else None
+    stats = stats_payload(index) if use_stats and not use_diagnosis else None
+    version = (diagnosis or stats or {}).get('data_version', '')
     key = cache_key(normalized, role, index['source_sha256'], index['index_version'],
-                    stats_version=stats['data_version'] if stats else '',
+                    stats_version=version,
                     student_id=student, experiment_id=service_lab())
     with _LOCK:
         if key in _CACHE:
             _METRICS['cache_hits'] += 1
             return response_evidence({**copy.deepcopy(_CACHE[key]), 'cache_hit': True}, 'ask')
-    if stats:
+    if diagnosis:
+        result = {**diagnosis, 'role': role, 'question': question, 'refused': False}
+    elif stats:
         result = {**stats, 'role': role, 'question': question, 'refused': False}
     else:
         try:
@@ -166,8 +224,14 @@ def health():
         manifest = validate_index()
     except StaleIndexError as exc:
         raise HTTPException(409, str(exc)) from exc
+    diagnosis_version = None
+    try:
+        diagnosis_version = read_json(DATA / 'project' / 'service_metrics.manifest.json').get('metrics_sha256')
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
     return response_evidence({'status': 'ready', 'index_version': manifest['index_version'],
                               'data_version': manifest['source_sha256'],
+                              'diagnosis_version': diagnosis_version,
                               'authentication': 'simulated_role_loopback_only'}, 'health')
 
 
@@ -179,6 +243,11 @@ def ask_endpoint(request: AskRequest):
 @app.get('/stats')
 def stats_endpoint():
     return response_evidence(stats_payload(), 'stats')
+
+
+@app.get('/diagnosis')
+def diagnosis_endpoint():
+    return response_evidence(diagnosis_payload(), 'diagnosis')
 
 
 @app.get('/metrics')

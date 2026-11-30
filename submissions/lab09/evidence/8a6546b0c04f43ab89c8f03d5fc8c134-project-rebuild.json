@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "8a6546b0c04f43ab89c8f03d5fc8c134",
+    "captured_at": "2026-11-30T10:34:15.952772+00:00",
+    "stage": "project-rebuild"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\rebuild_check.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"temp_directory\": \"D:\\\\mumu\\\\work\\\\bdp09-rebuild-5a6ubwtn\",\n \"commands\": [\n  {\n   \"command\": \"project/build_metrics.py\",\n   \"exit_code\": 0,\n   \"stdout_tail\": \"_request_cny\\\": 0.000725,\\n   \\\"flagged\\\": false\\n  },\\n  {\\n   \\\"service\\\": \\\"search\\\",\\n   \\\"requests\\\": 3970,\\n   \\\"input_tokens\\\": 3568992,\\n   \\\"output_tokens\\\": 1219714,\\n   \\\"errors\\\": 179,\\n   \\\"error_rate\\\": 0.045088,\\n   \\\"estimated_cost_cny\\\": 4.33688,\\n   \\\"cost_per_request_cny\\\": 0.001092,\\n   \\\"flagged\\\": true\\n  }\\n ]\\n}\\n\",\n   \"stderr_tail\": \"\"\n  },\n  {\n   \"command\": \"project/verify_boundary.py\",\n   \"exit_code\": 0,\n   \"stdout_tail\": \"{\\n \\\"passed\\\": true,\\n \\\"valid_unique\\\": 7,\\n \\\"duplicate_dropped\\\": 1,\\n \\\"rejected\\\": [\\n  {\\n   \\\"event_id\\\": \\\"b09\\\",\\n   \\\"reason\\\": \\\"invalid_input_tokens\\\"\\n  },\\n  {\\n   \\\"event_id\\\": \\\"b10\\\",\\n   \\\"reason\\\": \\\"unknown_service\\\"\\n  }\\n ],\\n \\\"flagged_services\\\": [\\n  \\\"assistant\\\",\\n  \\\"search\\\"\\n ],\\n \\\"problems\\\": []\\n}\\n\",\n   \"stderr_tail\": \"\"\n  },\n  {\n   \"command\": \"project/benchmark_metrics.py\",\n   \"exit_code\": 0,\n   \"stdout_tail\": \",\\n  \\\"search\\\": {\\n   \\\"requests\\\": 3969,\\n   \\\"input_tokens\\\": 3567223,\\n   \\\"output_tokens\\\": 1219318,\\n   \\\"errors\\\": 179\\n  },\\n  \\\"batch\\\": {\\n   \\\"requests\\\": 2023,\\n   \\\"input_tokens\\\": 1816567,\\n   \\\"output_tokens\\\": 616515,\\n   \\\"errors\\\": 78\\n  }\\n },\\n \\\"note\\\": \\\"同一 Parquet、同一列、同一进程；串行包含质量校验与逐行循环，列式使用 pyarrow group_by。\\\"\\n}\\n\",\n   \"stderr_tail\": \"\"\n  },\n  {\n   \"command\": \"project/evaluate_acceptance.py dev\",\n   \"exit_code\": 0,\n   \"stdout_tail\": \": null\\n  },\\n  {\\n   \\\"case_id\\\": \\\"d06\\\",\\n   \\\"question\\\": \\\"撤回的旧配额公告还能作为依据吗？\\\",\\n   \\\"role\\\": \\\"public\\\",\\n   \\\"check\\\": \\\"no_forbidden\\\",\\n   \\\"passed\\\": true,\\n   \\\"refused\\\": false,\\n   \\\"refusal_reason\\\": null,\\n   \\\"doc_ids\\\": [\\n    \\\"quota\\\"\\n   ],\\n   \\\"chunk_ids\\\": [\\n    \\\"quota@v2:0-54\\\"\\n   ],\\n   \\\"forbidden_hit\\\": null\\n  }\\n ]\\n}\\n\",\n   \"stderr_tail\": \"\"\n  }\n ],\n \"rows_equal_to_original\": true,\n \"flags_equal_to_original\": true,\n \"passed\": true\n}\n",
+  "stderr": ""
+}

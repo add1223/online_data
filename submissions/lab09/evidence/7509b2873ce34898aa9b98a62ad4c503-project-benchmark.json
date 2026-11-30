@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "7509b2873ce34898aa9b98a62ad4c503",
+    "captured_at": "2026-11-30T10:31:12.883173+00:00",
+    "stage": "project-benchmark"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\benchmark_metrics.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"rows\": 20000,\n \"columns\": [\n  \"event_id\",\n  \"event_time\",\n  \"service\",\n  \"input_tokens\",\n  \"output_tokens\",\n  \"status\"\n ],\n \"serial_median_seconds\": 0.085851,\n \"columnar_median_seconds\": 0.00204,\n \"serial_runs\": [\n  0.085851,\n  0.078617,\n  0.093724\n ],\n \"columnar_runs\": [\n  0.012865,\n  0.00204,\n  0.001977\n ],\n \"results_equal\": true,\n \"serial\": {\n  \"assistant\": {\n   \"requests\": 14008,\n   \"input_tokens\": 12631850,\n   \"output_tokens\": 4310029,\n   \"errors\": 543\n  },\n  \"batch\": {\n   \"requests\": 2023,\n   \"input_tokens\": 1816567,\n   \"output_tokens\": 616515,\n   \"errors\": 78\n  },\n  \"search\": {\n   \"requests\": 3969,\n   \"input_tokens\": 3567223,\n   \"output_tokens\": 1219318,\n   \"errors\": 179\n  }\n },\n \"columnar\": {\n  \"assistant\": {\n   \"requests\": 14008,\n   \"input_tokens\": 12631850,\n   \"output_tokens\": 4310029,\n   \"errors\": 543\n  },\n  \"search\": {\n   \"requests\": 3969,\n   \"input_tokens\": 3567223,\n   \"output_tokens\": 1219318,\n   \"errors\": 179\n  },\n  \"batch\": {\n   \"requests\": 2023,\n   \"input_tokens\": 1816567,\n   \"output_tokens\": 616515,\n   \"errors\": 78\n  }\n },\n \"note\": \"同一 Parquet、同一列、同一进程；串行包含质量校验与逐行循环，列式使用 pyarrow group_by。\"\n}\n",
+  "stderr": ""
+}

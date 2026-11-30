@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab09/evidence/freeze.json",
+  "sha256": "f11810508f5f6496a1bd420568ea8350ab387e87e4833371e90f3c06a5a00dfb",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "08acbe0c1eb64100a8c9339573081894",
+    "captured_at": "2026-11-30T10:32:14.360584+00:00",
+    "stage": "project-freeze"
+  }
+}

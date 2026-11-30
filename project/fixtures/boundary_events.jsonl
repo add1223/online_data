@@ -1,0 +1,10 @@
+{"event_id": "b01", "event_time": "2026-09-02T00:00:00Z", "service": "assistant", "input_tokens": 1000, "output_tokens": 500, "status": "ok"}
+{"event_id": "b02", "event_time": "2026-09-02T00:00:01Z", "service": "assistant", "input_tokens": 2000, "output_tokens": 100, "status": "error"}
+{"event_id": "b03", "event_time": "2026-09-02T00:00:02Z", "service": "batch", "input_tokens": 0, "output_tokens": 0, "status": "ok"}
+{"event_id": "b04", "event_time": "2026-09-02T00:00:03Z", "service": "batch", "input_tokens": 3000, "output_tokens": 1000, "status": "ok"}
+{"event_id": "b05", "event_time": "2026-09-02T00:00:04Z", "service": "search", "input_tokens": 4000, "output_tokens": 2000, "status": "ok"}
+{"event_id": "b06", "event_time": "2026-09-02T00:00:05Z", "service": "search", "input_tokens": 1000, "output_tokens": 500, "status": "error"}
+{"event_id": "b07", "event_time": "2026-08-31T23:00:00Z", "service": "search", "input_tokens": 2000, "output_tokens": 1000, "status": "ok"}
+{"event_id": "b01", "event_time": "2026-09-02T00:00:06Z", "service": "assistant", "input_tokens": 9999, "output_tokens": 9999, "status": "ok"}
+{"event_id": "b09", "event_time": "2026-09-02T00:00:07Z", "service": "assistant", "input_tokens": -1, "output_tokens": 10, "status": "ok"}
+{"event_id": "b10", "event_time": "2026-09-02T00:00:08Z", "service": "vision", "input_tokens": 10, "output_tokens": 10, "status": "ok"}

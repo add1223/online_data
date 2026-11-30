@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab09/evidence/acceptance_test.json",
+  "sha256": "c056d920397a5e854c7fe88daa5e268ffc3e2b410db3167e8e597eaaaf383a32",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "d451b9ad1b9747229b115219e1ee7188",
+    "captured_at": "2026-11-30T10:32:15.170956+00:00",
+    "stage": "project-acceptance-test"
+  }
+}

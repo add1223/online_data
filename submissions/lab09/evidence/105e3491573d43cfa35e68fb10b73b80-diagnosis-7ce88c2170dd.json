@@ -1,0 +1,91 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "105e3491573d43cfa35e68fb10b73b80",
+    "captured_at": "2026-11-30T10:31:53.831777+00:00",
+    "stage": "diagnosis-7ce88c2170dd"
+  },
+  "result": {
+    "tool": "service_diagnosis",
+    "data_version": "c47fe0ea3c7c17cb14fdb37f353d2ff860095dc487e76a23fbbb164745075c05",
+    "run_id": "677a780d3ecc",
+    "thresholds": {
+      "error_rate": 0.04
+    },
+    "rates_version": "course-sim-2026-11",
+    "currency": "CNY",
+    "rows": [
+      {
+        "cost_per_request_cny": 0.00146,
+        "error_rate": 0.038832,
+        "errors": 544,
+        "estimated_cost_cny": 20.451478,
+        "flagged": false,
+        "input_tokens": 12633388,
+        "output_tokens": 4310320,
+        "requests": 14009,
+        "service": "assistant"
+      },
+      {
+        "cost_per_request_cny": 0.000725,
+        "error_rate": 0.038557,
+        "errors": 78,
+        "estimated_cost_cny": 1.466445,
+        "flagged": false,
+        "input_tokens": 1816567,
+        "output_tokens": 616515,
+        "requests": 2023,
+        "service": "batch"
+      },
+      {
+        "cost_per_request_cny": 0.001092,
+        "error_rate": 0.045088,
+        "errors": 179,
+        "estimated_cost_cny": 4.33688,
+        "flagged": true,
+        "input_tokens": 3568992,
+        "output_tokens": 1219714,
+        "requests": 3970,
+        "service": "search"
+      }
+    ],
+    "flagged_services": [
+      "search"
+    ],
+    "citations": [
+      {
+        "doc_id": "release",
+        "version": 1,
+        "chunk_id": "release@v1:0-69"
+      },
+      {
+        "doc_id": "budget",
+        "version": 1,
+        "chunk_id": "budget@v1:0-78"
+      },
+      {
+        "doc_id": "citation",
+        "version": 1,
+        "chunk_id": "citation@v1:0-72"
+      }
+    ],
+    "answer": "按项目阈值 4%：search 错误率 4.51%，模拟成本 4.34 元。阈值与单价来自本人项目配置，引用仅用于现行规则依据。",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "knowledge_data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "scope": "模拟单价与固定阈值；不是厂商账单，也不是生产告警。",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "09",
+      "run_id": "105e3491573d43cfa35e68fb10b73b80",
+      "captured_at": "2026-11-30T10:31:53.831777+00:00",
+      "stage": "diagnosis-7ce88c2170dd"
+    },
+    "evidence_json_url": "/evidence-files/105e3491573d43cfa35e68fb10b73b80-diagnosis-7ce88c2170dd.json",
+    "evidence_html_url": "/evidence-files/105e3491573d43cfa35e68fb10b73b80-diagnosis-7ce88c2170dd.html"
+  },
+  "artifacts": []
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "680a833fd5e5465483df593555864f6d",
+    "captured_at": "2026-11-30T10:31:20.806224+00:00",
+    "stage": "project-replay"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\replay_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"run_id\": \"677a780d3ecc\",\n \"database\": \"D:\\\\mumu\\\\work\\\\data\\\\state\\\\runs\\\\677a780d3ecc\\\\events.sqlite\",\n \"rows_before\": 20002,\n \"offset_before\": 20002,\n \"duplicate_inserted\": 0,\n \"duplicate_rows\": 20002,\n \"duplicate_checkpoint\": [\n  [\n   1,\n   20002\n  ]\n ],\n \"failure_injected\": true,\n \"failed_rows\": 20002,\n \"failed_checkpoint\": [\n  [\n   1,\n   20002\n  ]\n ],\n \"failed_event_committed\": false,\n \"recovered_inserted\": 1,\n \"recovered_rows\": 20003,\n \"recovered_checkpoint\": [\n  [\n   1,\n   20003\n  ]\n ],\n \"replay_inserted\": 0,\n \"all_checks_passed\": true\n}\n",
+  "stderr": ""
+}

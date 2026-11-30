@@ -1,0 +1,26 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "105e3491573d43cfa35e68fb10b73b80",
+    "captured_at": "2026-11-30T10:31:53.831777+00:00",
+    "stage": "http_error-043d5bd42005"
+  },
+  "result": {
+    "detail": "缺少服务成本诊断快照，请运行 project/build_metrics.py",
+    "passed": false,
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "09",
+      "run_id": "105e3491573d43cfa35e68fb10b73b80",
+      "captured_at": "2026-11-30T10:31:53.831777+00:00",
+      "stage": "http_error-043d5bd42005"
+    },
+    "evidence_json_url": "/evidence-files/105e3491573d43cfa35e68fb10b73b80-http_error-043d5bd42005.json",
+    "evidence_html_url": "/evidence-files/105e3491573d43cfa35e68fb10b73b80-http_error-043d5bd42005.html"
+  },
+  "artifacts": []
+}

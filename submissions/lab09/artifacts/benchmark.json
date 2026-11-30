@@ -1,0 +1,65 @@
+{
+ "rows": 20000,
+ "columns": [
+  "event_id",
+  "event_time",
+  "service",
+  "input_tokens",
+  "output_tokens",
+  "status"
+ ],
+ "serial_median_seconds": 0.085851,
+ "columnar_median_seconds": 0.00204,
+ "serial_runs": [
+  0.085851,
+  0.078617,
+  0.093724
+ ],
+ "columnar_runs": [
+  0.012865,
+  0.00204,
+  0.001977
+ ],
+ "results_equal": true,
+ "serial": {
+  "assistant": {
+   "requests": 14008,
+   "input_tokens": 12631850,
+   "output_tokens": 4310029,
+   "errors": 543
+  },
+  "batch": {
+   "requests": 2023,
+   "input_tokens": 1816567,
+   "output_tokens": 616515,
+   "errors": 78
+  },
+  "search": {
+   "requests": 3969,
+   "input_tokens": 3567223,
+   "output_tokens": 1219318,
+   "errors": 179
+  }
+ },
+ "columnar": {
+  "assistant": {
+   "requests": 14008,
+   "input_tokens": 12631850,
+   "output_tokens": 4310029,
+   "errors": 543
+  },
+  "search": {
+   "requests": 3969,
+   "input_tokens": 3567223,
+   "output_tokens": 1219318,
+   "errors": 179
+  },
+  "batch": {
+   "requests": 2023,
+   "input_tokens": 1816567,
+   "output_tokens": 616515,
+   "errors": 78
+  }
+ },
+ "note": "同一 Parquet、同一列、同一进程；串行包含质量校验与逐行循环，列式使用 pyarrow group_by。"
+}

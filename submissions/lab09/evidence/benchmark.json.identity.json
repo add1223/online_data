@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab09/evidence/benchmark.json",
+  "sha256": "2359d0d19c94407713ea229005e703b11a2f534475c1439fca2c71dc565e83a8",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "7509b2873ce34898aa9b98a62ad4c503",
+    "captured_at": "2026-11-30T10:31:12.883173+00:00",
+    "stage": "project-benchmark"
+  }
+}

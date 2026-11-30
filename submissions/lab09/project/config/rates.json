@@ -1,0 +1,14 @@
+{
+  "version": "course-sim-2026-11",
+  "currency": "CNY",
+  "unit": "per_1m_tokens",
+  "source": "课程假设的模拟单价，不是厂商账单",
+  "rates": {
+    "assistant": {"input": 0.8, "output": 2.4},
+    "batch": {"input": 0.4, "output": 1.2},
+    "search": {"input": 0.6, "output": 1.8}
+  },
+  "thresholds": {
+    "error_rate": 0.04
+  }
+}

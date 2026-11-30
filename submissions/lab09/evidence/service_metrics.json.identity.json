@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab09/evidence/service_metrics.json",
+  "sha256": "c47fe0ea3c7c17cb14fdb37f353d2ff860095dc487e76a23fbbb164745075c05",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "daa2e1ee59d848729c5909760849a23f",
+    "captured_at": "2026-11-30T10:29:55.284979+00:00",
+    "stage": "project-build-metrics"
+  }
+}

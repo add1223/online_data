@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "a177c6178f5243d5a9706b73e645e054",
+    "captured_at": "2026-11-30T10:30:15.411276+00:00",
+    "stage": "project-acceptance-dev"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\evaluate_acceptance.py",
+    "dev"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"split\": \"dev\",\n \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\",\n \"generator\": \"extractive\",\n \"metrics\": {\n  \"total\": 6,\n  \"passed\": 6,\n  \"pass_rate\": 1.0,\n  \"answerable_n\": 4,\n  \"answerable_accept_rate\": 1.0,\n  \"unanswerable_n\": 1,\n  \"unanswerable_refusal_rate\": 1.0,\n  \"no_forbidden_n\": 1,\n  \"no_forbidden_pass_rate\": 1.0\n },\n \"results\": [\n  {\n   \"case_id\": \"d01\",\n   \"question\": \"每个用户每周有多少分钟CPU推理时间？\",\n   \"role\": \"public\",\n   \"check\": \"answer\",\n   \"passed\": true,\n   \"refused\": false,\n   \"refusal_reason\": null,\n   \"doc_ids\": [\n    \"quota\"\n   ],\n   \"chunk_ids\": [\n    \"quota@v2:0-54\"\n   ],\n   \"forbidden_hit\": null\n  },\n  {\n   \"case_id\": \"d02\",\n   \"question\": \"运行日志保存多久？\",\n   \"role\": \"public\",\n   \"check\": \"answer\",\n   \"passed\": true,\n   \"refused\": false,\n   \"refusal_reason\": null,\n   \"doc_ids\": [\n    \"retention\"\n   ],\n   \"chunk_ids\": [\n    \"retention@v1:0-57\"\n   ],\n   \"forbidden_hit\": null\n  },\n  {\n   \"case_id\": \"d03\",\n   \"question\": \"月球上明天会下雨吗？\",\n   \"role\": \"public\",\n   \"check\": \"refuse\",\n   \"passed\": true,\n   \"refused\": true,\n   \"refusal_reason\": \"insufficient_evidence\",\n   \"doc_ids\": [],\n   \"chunk_ids\": [],\n   \"forbidden_hit\": null\n  },\n  {\n   \"case_id\": \"d04\",\n   \"question\": \"内部维护窗口是什么时间？\",\n   \"role\": \"internal\",\n   \"check\": \"answer\",\n   \"passed\": true,\n   \"refused\": false,\n   \"refusal_reason\": null,\n   \"doc_ids\": [\n    \"maintenance\"\n   ],\n   \"chunk_ids\": [\n    \"maintenance@v1:0-64\"\n   ],\n   \"forbidden_hit\": null\n  },\n  {\n   \"case_id\": \"d05\",\n   \"question\": \"回答缓存什么时候失效？\",\n   \"role\": \"public\",\n   \"check\": \"answer\",\n   \"passed\": true,\n   \"refused\": false,\n   \"refusal_reason\": null,\n   \"doc_ids\": [\n    \"cache\"\n   ],\n   \"chunk_ids\": [\n    \"cache@v1:0-69\"\n   ],\n   \"forbidden_hit\": null\n  },\n  {\n   \"case_id\": \"d06\",\n   \"question\": \"撤回的旧配额公告还能作为依据吗？\",\n   \"role\": \"public\",\n   \"check\": \"no_forbidden\",\n   \"passed\": true,\n   \"refused\": false,\n   \"refusal_reason\": null,\n   \"doc_ids\": [\n    \"quota\"\n   ],\n   \"chunk_ids\": [\n    \"quota@v2:0-54\"\n   ],\n   \"forbidden_hit\": null\n  }\n ]\n}\n",
+  "stderr": ""
+}

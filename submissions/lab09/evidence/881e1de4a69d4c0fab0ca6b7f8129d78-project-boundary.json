@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "881e1de4a69d4c0fab0ca6b7f8129d78",
+    "captured_at": "2026-11-30T10:30:02.148347+00:00",
+    "stage": "project-boundary"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\verify_boundary.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"passed\": true,\n \"valid_unique\": 7,\n \"duplicate_dropped\": 1,\n \"rejected\": [\n  {\n   \"event_id\": \"b09\",\n   \"reason\": \"invalid_input_tokens\"\n  },\n  {\n   \"event_id\": \"b10\",\n   \"reason\": \"unknown_service\"\n  }\n ],\n \"flagged_services\": [\n  \"assistant\",\n  \"search\"\n ],\n \"problems\": []\n}\n",
+  "stderr": ""
+}

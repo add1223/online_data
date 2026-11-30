@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "d53ba263f1d94f7c887233f18d1d86a2",
+    "captured_at": "2026-11-30T10:31:40.554650+00:00",
+    "stage": "project-http-probe"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\http_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"label\": \"health\", \"http_status\": 200, \"status\": \"ready\", \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\", \"diagnosis_version\": \"c47fe0ea3c7c17cb14fdb37f353d2ff860095dc487e76a23fbbb164745075c05\", \"stage\": \"health-5c03a9415239\"}\n{\"label\": \"diagnosis\", \"http_status\": 200, \"tool\": \"service_diagnosis\", \"flagged_services\": [\"search\"], \"citations\": [\"release@v1:0-69\", \"budget@v1:0-78\", \"citation@v1:0-72\"], \"data_version\": \"c47fe0ea3c7c17cb14fdb37f353d2ff860095dc487e76a23fbbb164745075c05\", \"stage\": \"diagnosis-dec90bb9fec4\"}\n{\"label\": \"ask-quota\", \"http_status\": 200, \"refused\": false, \"citations\": [\"quota@v2:0-54\"], \"cache_hit\": false, \"stage\": \"ask-d2b6e0143d62\"}\n{\"label\": \"ask-diagnosis\", \"http_status\": 200, \"tool\": \"service_diagnosis\", \"flagged_services\": [\"search\"], \"cache_hit\": false, \"stage\": \"ask-5d8991cde92f\"}\n{\"label\": \"ask-stats\", \"http_status\": 200, \"tool\": \"service_stats\", \"rows\": 3, \"data_version\": \"d9d4eb24264819b20d5e64a86138b075df3efb0664a677c7a507e9b6d9f5466c\", \"stage\": \"ask-62fdcad3b10e\"}\n",
+  "stderr": ""
+}

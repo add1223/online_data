@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "08acbe0c1eb64100a8c9339573081894",
+    "captured_at": "2026-11-30T10:32:14.360584+00:00",
+    "stage": "project-freeze"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\project\\freeze.py"
+  ],
+  "exit_code": 0,
+  "stdout": "{\n \"created_at\": \"2026-11-30T10:32:14.924989+00:00\",\n \"index_version\": \"e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb\",\n \"data_version\": \"386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b\",\n \"generator\": \"extractive\",\n \"files\": {\n  \"project/core.py\": \"e8755e4097fa45cc3b5f2b4063c669402190fed985b4897e48920999bbd89942\",\n  \"project/build_metrics.py\": \"749f4d475a73936bf2a569d7fe3d5b9c588dc2322e374f89116b2cbdcefadb4f\",\n  \"project/evaluate_acceptance.py\": \"9312e1b71d33aaa2d0f8f3ddeff58b340fe5e06e568b94d94587741c1c1e9291\",\n  \"project/config/rates.json\": \"e40ba687b79a939fb60a268f889b5cdfb9ab32245c1491af1078f703466c1a1e\",\n  \"project/acceptance/dev.jsonl\": \"6150c54232594bea520b280cce151591e8d992322857c2d8bd91f20aafc5674d\",\n  \"project/acceptance/test.jsonl\": \"8e2fcceb58b5696739299ed27ea2f489d45ac600cbe9d3b7e43e01356ef6576e\",\n  \"coursekit/service.py\": \"a39783aae3ec7d3e9743b8c002b0ab43055d09e915b02c1629e2b987b0209e82\",\n  \"coursekit/intelligence.py\": \"f26a8edf7a1c769ab8305049c247e269719acbb639f6c83637817155ef4b0608\"\n },\n \"note\": \"项目验收前冻结代码、配置与题集；test 只运行一次，之后修改标记为回归检查。\"\n}\n",
+  "stderr": ""
+}

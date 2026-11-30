@@ -1,0 +1,189 @@
+{
+ "requests": 20,
+ "concurrency": 1,
+ "errors": 0,
+ "error_rate": 0.0,
+ "wall_seconds": 0.5325,
+ "throughput_requests_per_second": 37.56,
+ "p50_ms": 24.248,
+ "p95_ms": 38.491,
+ "cache_hits": 17,
+ "cache_hit_rate": 0.85,
+ "server_metrics_before": {
+  "requests": 0,
+  "errors": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "cache_entries": 0
+ },
+ "server_metrics_after": {
+  "requests": 21,
+  "errors": 0,
+  "cache_hits": 17,
+  "cache_misses": 3,
+  "cache_entries": 3
+ },
+ "details": [
+  {
+   "request_no": 1,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 23.756,
+   "cache_hit": false,
+   "tool": null
+  },
+  {
+   "request_no": 2,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 16.761,
+   "cache_hit": false,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 3,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 40.955,
+   "cache_hit": false,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 4,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 17.147,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 5,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 19.926,
+   "cache_hit": true,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 6,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 37.843,
+   "cache_hit": true,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 7,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 28.921,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 8,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 30.872,
+   "cache_hit": true,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 9,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 24.74,
+   "cache_hit": true,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 10,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 34.469,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 11,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 16.916,
+   "cache_hit": true,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 12,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 20.558,
+   "cache_hit": true,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 13,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 38.361,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 14,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 32.985,
+   "cache_hit": true,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 15,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 35.771,
+   "cache_hit": true,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 16,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 16.6,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 17,
+   "kind": "stats",
+   "status": 200,
+   "latency_ms": 36.612,
+   "cache_hit": true,
+   "tool": "service_stats"
+  },
+  {
+   "request_no": 18,
+   "kind": "diagnosis",
+   "status": 200,
+   "latency_ms": 22.203,
+   "cache_hit": true,
+   "tool": "service_diagnosis"
+  },
+  {
+   "request_no": 19,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 16.581,
+   "cache_hit": true,
+   "tool": null
+  },
+  {
+   "request_no": 20,
+   "kind": "quota",
+   "status": 200,
+   "latency_ms": 19.028,
+   "cache_hit": true,
+   "tool": null
+  }
+ ],
+ "scope": "本机串行、单进程、20条；不是最大并发容量；p95只描述本组样本。"
+}

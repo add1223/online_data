@@ -1,0 +1,29 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "f510182924a045c0a7a372631c2933e0",
+    "captured_at": "2026-11-30T10:31:34.278858+00:00",
+    "stage": "health-5c03a9415239"
+  },
+  "result": {
+    "status": "ready",
+    "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+    "data_version": "386bb12fb56fb2ed0e7e503fb640b73a497ebc04f72a31a152aa82cee0f5b47b",
+    "diagnosis_version": "c47fe0ea3c7c17cb14fdb37f353d2ff860095dc487e76a23fbbb164745075c05",
+    "authentication": "simulated_role_loopback_only",
+    "_evidence": {
+      "schema_version": 1,
+      "student_id": "2410311322",
+      "experiment_id": "09",
+      "run_id": "f510182924a045c0a7a372631c2933e0",
+      "captured_at": "2026-11-30T10:31:34.278858+00:00",
+      "stage": "health-5c03a9415239"
+    },
+    "evidence_json_url": "/evidence-files/f510182924a045c0a7a372631c2933e0-health-5c03a9415239.json",
+    "evidence_html_url": "/evidence-files/f510182924a045c0a7a372631c2933e0-health-5c03a9415239.html"
+  },
+  "artifacts": []
+}

@@ -1,0 +1,110 @@
+{
+ "split": "dev",
+ "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+ "generator": "extractive",
+ "metrics": {
+  "total": 6,
+  "passed": 6,
+  "pass_rate": 1.0,
+  "answerable_n": 4,
+  "answerable_accept_rate": 1.0,
+  "unanswerable_n": 1,
+  "unanswerable_refusal_rate": 1.0,
+  "no_forbidden_n": 1,
+  "no_forbidden_pass_rate": 1.0
+ },
+ "results": [
+  {
+   "case_id": "d01",
+   "question": "每个用户每周有多少分钟CPU推理时间？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "quota"
+   ],
+   "chunk_ids": [
+    "quota@v2:0-54"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "d02",
+   "question": "运行日志保存多久？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "retention"
+   ],
+   "chunk_ids": [
+    "retention@v1:0-57"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "d03",
+   "question": "月球上明天会下雨吗？",
+   "role": "public",
+   "check": "refuse",
+   "passed": true,
+   "refused": true,
+   "refusal_reason": "insufficient_evidence",
+   "doc_ids": [],
+   "chunk_ids": [],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "d04",
+   "question": "内部维护窗口是什么时间？",
+   "role": "internal",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "maintenance"
+   ],
+   "chunk_ids": [
+    "maintenance@v1:0-64"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "d05",
+   "question": "回答缓存什么时候失效？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "cache"
+   ],
+   "chunk_ids": [
+    "cache@v1:0-69"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "d06",
+   "question": "撤回的旧配额公告还能作为依据吗？",
+   "role": "public",
+   "check": "no_forbidden",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "quota"
+   ],
+   "chunk_ids": [
+    "quota@v2:0-54"
+   ],
+   "forbidden_hit": null
+  }
+ ]
+}

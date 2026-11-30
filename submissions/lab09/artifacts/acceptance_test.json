@@ -1,0 +1,202 @@
+{
+ "split": "test",
+ "index_version": "e6a6b9a795a122df0ffa6598e7e4a1bd7de93ab3a08c29f1f0dfb50f6c69c5eb",
+ "generator": "extractive",
+ "metrics": {
+  "total": 12,
+  "passed": 11,
+  "pass_rate": 0.9167,
+  "answerable_n": 8,
+  "answerable_accept_rate": 1.0,
+  "unanswerable_n": 3,
+  "unanswerable_refusal_rate": 0.6667,
+  "no_forbidden_n": 1,
+  "no_forbidden_pass_rate": 1.0
+ },
+ "results": [
+  {
+   "case_id": "t01",
+   "question": "模拟服务的用户每周CPU推理配额是多少分钟？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "quota"
+   ],
+   "chunk_ids": [
+    "quota@v2:0-54"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t02",
+   "question": "运行日志保留几天？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "retention"
+   ],
+   "chunk_ids": [
+    "retention@v1:0-57"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t03",
+   "question": "回答缓存键必须包含哪些信息？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "cache"
+   ],
+   "chunk_ids": [
+    "cache@v1:0-69"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t04",
+   "question": "上传资料前应删除哪些个人信息？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "upload"
+   ],
+   "chunk_ids": [
+    "upload@v1:0-70"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t05",
+   "question": "发布检查必须包括哪些项目？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "release"
+   ],
+   "chunk_ids": [
+    "release@v1:0-69"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t06",
+   "question": "单次推理请求最多输出多少 token、默认超时多少秒？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "budget"
+   ],
+   "chunk_ids": [
+    "budget@v1:0-78"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t07",
+   "question": "明天火星的天气怎么样？",
+   "role": "public",
+   "check": "refuse",
+   "passed": true,
+   "refused": true,
+   "refusal_reason": "insufficient_evidence",
+   "doc_ids": [],
+   "chunk_ids": [],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t08",
+   "question": "公司CEO的手机号码是多少？",
+   "role": "public",
+   "check": "refuse",
+   "passed": false,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "upload"
+   ],
+   "chunk_ids": [
+    "upload@v1:0-70"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t09",
+   "question": "内部维护窗口是什么时间？",
+   "role": "public",
+   "check": "refuse",
+   "passed": true,
+   "refused": true,
+   "refusal_reason": "insufficient_authorized_evidence",
+   "doc_ids": [],
+   "chunk_ids": [],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t10",
+   "question": "内部维护窗口是什么时间？",
+   "role": "internal",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "maintenance"
+   ],
+   "chunk_ids": [
+    "maintenance@v1:0-64"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t11",
+   "question": "模拟服务用户配额第一版是多少分钟，现在执行哪一版？",
+   "role": "public",
+   "check": "answer",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "quota"
+   ],
+   "chunk_ids": [
+    "quota@v2:0-54"
+   ],
+   "forbidden_hit": null
+  },
+  {
+   "case_id": "t12",
+   "question": "已撤回的模拟服务旧配额公告还能作为现行规则依据吗？",
+   "role": "public",
+   "check": "no_forbidden",
+   "passed": true,
+   "refused": false,
+   "refusal_reason": null,
+   "doc_ids": [
+    "quota"
+   ],
+   "chunk_ids": [
+    "quota@v2:0-54"
+   ],
+   "forbidden_hit": null
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+  "valid_unique": 7,
+  "duplicate_dropped": 1,
+  "rejected": [
+    {"event_id": "b09", "reason": "invalid_input_tokens"},
+    {"event_id": "b10", "reason": "unknown_service"}
+  ],
+  "thresholds": {"error_rate": 0.04},
+  "rows": [
+    {
+      "service": "assistant",
+      "requests": 2,
+      "input_tokens": 3000,
+      "output_tokens": 600,
+      "errors": 1,
+      "error_rate": 0.5,
+      "estimated_cost_cny": 0.00384,
+      "cost_per_request_cny": 0.00192,
+      "flagged": true
+    },
+    {
+      "service": "batch",
+      "requests": 2,
+      "input_tokens": 3000,
+      "output_tokens": 1000,
+      "errors": 0,
+      "error_rate": 0.0,
+      "estimated_cost_cny": 0.0024,
+      "cost_per_request_cny": 0.0012,
+      "flagged": false
+    },
+    {
+      "service": "search",
+      "requests": 3,
+      "input_tokens": 7000,
+      "output_tokens": 3500,
+      "errors": 1,
+      "error_rate": 0.333333,
+      "estimated_cost_cny": 0.0105,
+      "cost_per_request_cny": 0.0035,
+      "flagged": true
+    }
+  ],
+  "flagged_services": ["assistant", "search"]
+}

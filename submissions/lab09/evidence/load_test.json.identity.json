@@ -1,0 +1,12 @@
+{
+  "file": "submissions/lab09/evidence/load_test.json",
+  "sha256": "82cee959455962706f40554c7a9f53c3ef5226c7b5f57e914897627678701161",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "09",
+    "run_id": "ed6d0ab3d1ef450c9e1ea5d2f00e9d31",
+    "captured_at": "2026-11-30T10:32:00.115128+00:00",
+    "stage": "project-load-test"
+  }
+}
