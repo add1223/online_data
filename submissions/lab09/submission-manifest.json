@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "09",
-    "run_id": "60cab507756642bdb18e73540a710ba5",
-    "captured_at": "2026-11-30T10:39:37.974866+00:00",
+    "run_id": "a6c1377fc5094a89b71e7b351c7e415a",
+    "captured_at": "2026-11-30T10:43:32.327880+00:00",
     "stage": "submission"
   },
   "report": {
-    "file": "项目报告.md",
-    "sha256": "8ad645b2f1cf5d8721677e1b14ba2f388af41e7945f136e84621540c6888531b"
+    "file": "实验09报告_2410311322.pdf",
+    "sha256": "86a8cfb0e9324f1d6d4952b26b591470536aa5d1393649a12cecb518b240c30e"
   },
   "files": [
     {
@@ -459,7 +459,7 @@
     },
     {
       "file": "README.md",
-      "sha256": "4507c0d829f8824eeea762d15d46b4ff106fcc6b5b3eec080d3fd701ffe0782c"
+      "sha256": "4346b10a71fe664b9f620b9dee37a6ce22ad7a1ad8dea82d8f9a9e6957290da2"
     },
     {
       "file": "requirements.txt",
@@ -516,6 +516,14 @@
     {
       "file": "screenshots/12-unit-tests.png",
       "sha256": "d1cd51705030fcf49b93946beecda8b5b45583bb48b2ac77bded0e8ffa311684"
+    },
+    {
+      "file": "实验09报告_2410311322.pdf",
+      "sha256": "86a8cfb0e9324f1d6d4952b26b591470536aa5d1393649a12cecb518b240c30e"
+    },
+    {
+      "file": "陶志杰-项目9-2410311322.docx",
+      "sha256": "d0177f4c8a317175383f55af90e304b87e5a6eef69e1b1fae02333796d1f9dfa"
     },
     {
       "file": "项目报告.md",
