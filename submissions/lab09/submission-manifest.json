@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "09",
-    "run_id": "c477de963fc84c6e89d08a0a542509fa",
-    "captured_at": "2026-11-30T10:37:28.254701+00:00",
+    "run_id": "60cab507756642bdb18e73540a710ba5",
+    "captured_at": "2026-11-30T10:39:37.974866+00:00",
     "stage": "submission"
   },
   "report": {
     "file": "项目报告.md",
-    "sha256": "7c1e4a07de66d5966a1a1998b67b4378f18df034ff3fdbddcfa5f175eff305a6"
+    "sha256": "8ad645b2f1cf5d8721677e1b14ba2f388af41e7945f136e84621540c6888531b"
   },
   "files": [
     {
@@ -459,7 +459,7 @@
     },
     {
       "file": "README.md",
-      "sha256": "051369f457da781d11758187c0d121097705b538e9fd3e6e9c528450831e044d"
+      "sha256": "4507c0d829f8824eeea762d15d46b4ff106fcc6b5b3eec080d3fd701ffe0782c"
     },
     {
       "file": "requirements.txt",
@@ -519,11 +519,11 @@
     },
     {
       "file": "项目报告.md",
-      "sha256": "7c1e4a07de66d5966a1a1998b67b4378f18df034ff3fdbddcfa5f175eff305a6"
+      "sha256": "8ad645b2f1cf5d8721677e1b14ba2f388af41e7945f136e84621540c6888531b"
     },
     {
       "file": "项目方案.md",
-      "sha256": "ccd242c729069468f51d84b2400f6dfa67794eaddb8f25ba3585765e8eaef412"
+      "sha256": "ea61c6da6f366fcdbdc1bc911fdfa1d2d99bb428ef750c2c373efff4deee7379"
     }
   ],
   "runs": [
