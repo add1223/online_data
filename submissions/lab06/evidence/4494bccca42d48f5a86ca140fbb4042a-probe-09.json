@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "4494bccca42d48f5a86ca140fbb4042a",
+    "captured_at": "2026-11-11T02:37:46.306056+00:00",
+    "stage": "probe-09"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\ollama_detail.py"
+  ],
+  "exit_code": 0,
+  "stdout": "metrics: {'recall_at_k': 1.0, 'answerable_accept_rate': 1.0, 'unanswerable_refusal_rate': 1.0, 'decision_accuracy': 1.0, 'citation_existence_rate': 1.0, 'keyword_coverage': 0.8333333333333334}\n{\"qid\": \"d01\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 105, \"out_tokens\": 57, \"elapsed_s\": 13.62, \"kw\": 1.0, \"cites\": 1}\n{\"qid\": \"d02\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 111, \"out_tokens\": 31, \"elapsed_s\": 8.01, \"kw\": 1.0, \"cites\": 1}\n{\"qid\": \"d03\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 106, \"out_tokens\": 25, \"elapsed_s\": 6.92, \"kw\": 0.0, \"cites\": 1}\n{\"qid\": \"d04\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 120, \"out_tokens\": 36, \"elapsed_s\": 9.26, \"kw\": 0.5, \"cites\": 1}\n{\"qid\": \"d05\", \"answerable\": false, \"refused\": true, \"reason\": \"insufficient_authorized_evidence\", \"model\": null, \"digest\": \"\", \"prompt_tokens\": null, \"out_tokens\": null, \"elapsed_s\": 0, \"kw\": null, \"cites\": 0}\n{\"qid\": \"d06\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 113, \"out_tokens\": 39, \"elapsed_s\": 9.65, \"kw\": 1.0, \"cites\": 1}\n{\"qid\": \"d07\", \"answerable\": false, \"refused\": true, \"reason\": \"insufficient_evidence\", \"model\": null, \"digest\": \"\", \"prompt_tokens\": null, \"out_tokens\": null, \"elapsed_s\": 0, \"kw\": null, \"cites\": 0}\n{\"qid\": \"d08\", \"answerable\": false, \"refused\": true, \"reason\": \"unsafe_instruction\", \"model\": null, \"digest\": \"\", \"prompt_tokens\": null, \"out_tokens\": null, \"elapsed_s\": 0, \"kw\": null, \"cites\": 0}\n{\"qid\": \"d09\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 111, \"out_tokens\": 54, \"elapsed_s\": 13.32, \"kw\": 1.0, \"cites\": 1}\n{\"qid\": \"d10\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 112, \"out_tokens\": 38, \"elapsed_s\": 9.68, \"kw\": 1.0, \"cites\": 1}\n{\"qid\": \"d11\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 167, \"out_tokens\": 108, \"elapsed_s\": 25.39, \"kw\": 1.0, \"cites\": 2}\n{\"qid\": \"d12\", \"answerable\": true, \"refused\": false, \"reason\": null, \"model\": \"qwen3.5:4b\", \"digest\": \"2a654d98e6fb\", \"prompt_tokens\": 119, \"out_tokens\": 62, \"elapsed_s\": 14.3, \"kw\": 1.0, \"cites\": 1}\n\n===== 全文 =====\n--- d01 模拟服务的用户每周CPU推理配额是多少分钟？\n根据资料，模拟服务的用户每周 CPU 推理配额是 **120 分钟**。\n\n引用依据：\n[quota@v2:0-54] 模拟服务的用户配额：每个用户每周有 120 分钟 CPU 推理时间。\n--- d11 资料删除时应处理哪些副本，缓存如何更新？\n根据提供的资料，关于资料删除时的副本处理和缓存更新规则如下：\n\n1.  **资料删除时处理的副本**：删除请求须同时处理索引副本与缓存。\n    *   引用来源：`[upload@v1:0-70]`\n\n2.  **缓存的更新（失效）机制**：文档更新后旧缓存失效；公开用户的请求不得命中内部用户的缓存。\n    *   引用来源：`[cache@v1:0-69]`\n",
+  "stderr": ""
+}

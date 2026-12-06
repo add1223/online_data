@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "06",
-    "run_id": "93e711a3893a4ad6a52aed94b5ce5855",
-    "captured_at": "2026-11-11T02:45:25.851637+00:00",
+    "run_id": "2a9fce8d3388406ca4b9bc79a0372175",
+    "captured_at": "2026-12-06T10:16:01.984768+00:00",
     "stage": "submission"
   },
   "report": {
     "file": "实验06报告_2410311322.pdf",
-    "sha256": "2d6f8fbb3a1812fbf32e5a46b8a194e929c92ffa064c0c8110fff38e81021c0e"
+    "sha256": "344a0d13bda4339087f79c37a168a07f839d67bfc67d0d8d36459b364c20f705"
   },
   "files": [
     {
@@ -134,12 +134,28 @@
       "sha256": "9d973d92a177d3576876da3ff78b4ce855c5f4deb17dd9548017cf21ebaf732d"
     },
     {
+      "file": "evidence/4494bccca42d48f5a86ca140fbb4042a-probe-09.html",
+      "sha256": "2b4adc70f0797e3496afa53e0b7a9caedeb1dafae719c0ebf7b4c8fb4361cd89"
+    },
+    {
+      "file": "evidence/4494bccca42d48f5a86ca140fbb4042a-probe-09.json",
+      "sha256": "a5fc8c5fc08ee7badd78cb1a50ca2dba4a8a71ea698fe664b4f361360f733b8b"
+    },
+    {
       "file": "evidence/54da2e09b3134d8aba5b4f23b116594f-evaluation.html",
       "sha256": "523bc00407c2f841a2c2c4b2a513bc6bb72829b3ae9bf093984e654c6647b75c"
     },
     {
       "file": "evidence/54da2e09b3134d8aba5b4f23b116594f-evaluation.json",
       "sha256": "226b5760193452aeac605a73389ae54fdca5c72f8cf17872be04977b6bc50c9c"
+    },
+    {
+      "file": "evidence/755292a6c8fa42f2b4c65dc91fac329d-evaluation.html",
+      "sha256": "c4188fee54cbd1122635e9f5de5e9b8e87de19c5883ca0176720f0ce989d9b54"
+    },
+    {
+      "file": "evidence/755292a6c8fa42f2b4c65dc91fac329d-evaluation.json",
+      "sha256": "786a53059ed49a6fdb538085853bbd93c59b0beadba62e506f74eef652c0ecd7"
     },
     {
       "file": "evidence/7b900f845a094d81ab9b25117c4cc139-probe-01.html",
@@ -212,6 +228,14 @@
     {
       "file": "evidence/cbc83570f66b47b2aa77410a04bc7de7-start.json",
       "sha256": "fbddf1a73b623f3322f26005a0ebe9ed5629db3d3c7d1b25886339ef4af0ffdd"
+    },
+    {
+      "file": "evidence/cec5d19f6fac47a9ac0ffe7aa36e87a0-probe-12-gate.html",
+      "sha256": "591a6b195f508df764aca2d8d2285213586a13f01d22c5096451ff018ac01385"
+    },
+    {
+      "file": "evidence/cec5d19f6fac47a9ac0ffe7aa36e87a0-probe-12-gate.json",
+      "sha256": "fdc377da581f1100f517cd5a87d56ba18bd08d1fde85b7a9cf73b5352229b962"
     },
     {
       "file": "evidence/d23d0285cf7a42aa8b8910caa29e85b0-evaluation.html",
@@ -367,11 +391,11 @@
     },
     {
       "file": "实验06报告_2410311322.pdf",
-      "sha256": "2d6f8fbb3a1812fbf32e5a46b8a194e929c92ffa064c0c8110fff38e81021c0e"
+      "sha256": "344a0d13bda4339087f79c37a168a07f839d67bfc67d0d8d36459b364c20f705"
     },
     {
       "file": "陶志杰-实验6-2410311322.docx",
-      "sha256": "303dde195f32ebbf7c0f8522286967b9a5b785c7a3adf6e0e18d7917351d7e36"
+      "sha256": "30bc4a9e1cf251237753deaa7128efb7b1832f44e5a0ff4130b34df58720b8c3"
     },
     {
       "file": "预测原稿.md",
@@ -428,6 +452,18 @@
       }
     },
     {
+      "file": "evidence/4494bccca42d48f5a86ca140fbb4042a-probe-09.json",
+      "sha256": "a5fc8c5fc08ee7badd78cb1a50ca2dba4a8a71ea698fe664b4f361360f733b8b",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "4494bccca42d48f5a86ca140fbb4042a",
+        "captured_at": "2026-11-11T02:37:46.306056+00:00",
+        "stage": "probe-09"
+      }
+    },
+    {
       "file": "evidence/54da2e09b3134d8aba5b4f23b116594f-evaluation.json",
       "sha256": "226b5760193452aeac605a73389ae54fdca5c72f8cf17872be04977b6bc50c9c",
       "_evidence": {
@@ -436,6 +472,18 @@
         "experiment_id": "06",
         "run_id": "54da2e09b3134d8aba5b4f23b116594f",
         "captured_at": "2026-11-11T02:26:23.200185+00:00",
+        "stage": "evaluation"
+      }
+    },
+    {
+      "file": "evidence/755292a6c8fa42f2b4c65dc91fac329d-evaluation.json",
+      "sha256": "786a53059ed49a6fdb538085853bbd93c59b0beadba62e506f74eef652c0ecd7",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "755292a6c8fa42f2b4c65dc91fac329d",
+        "captured_at": "2026-11-11T02:35:36.887408+00:00",
         "stage": "evaluation"
       }
     },
@@ -533,6 +581,18 @@
         "run_id": "b9b702eb827c4629a293c29f096c078c",
         "captured_at": "2026-11-11T02:25:06.429377+00:00",
         "stage": "probe-05"
+      }
+    },
+    {
+      "file": "evidence/cec5d19f6fac47a9ac0ffe7aa36e87a0-probe-12-gate.json",
+      "sha256": "fdc377da581f1100f517cd5a87d56ba18bd08d1fde85b7a9cf73b5352229b962",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "06",
+        "run_id": "cec5d19f6fac47a9ac0ffe7aa36e87a0",
+        "captured_at": "2026-11-11T02:42:34.853008+00:00",
+        "stage": "probe-12-gate"
       }
     },
     {

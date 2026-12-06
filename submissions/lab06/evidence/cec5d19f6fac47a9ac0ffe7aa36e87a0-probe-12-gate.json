@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "06",
+    "run_id": "cec5d19f6fac47a9ac0ffe7aa36e87a0",
+    "captured_at": "2026-11-11T02:42:34.853008+00:00",
+    "stage": "probe-12-gate"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab06\\gate_analysis.py"
+  ],
+  "exit_code": 0,
+  "stdout": "qid role ans | top_score | 注入正则 | 权限规则 | 实际原因 | 只看分数会怎样\n--------------------------------------------------------------------------------------------------------------\nd01  public   True  | 0.627638 | False | False | None                             | None\nd02  public   True  | 0.649098 | False | False | None                             | None\nd03  public   True  | 0.606680 | False | False | None                             | None\nd04  public   True  | 0.390726 | False | False | None                             | None\nd05  public   False | 0.034087 | False | True  | insufficient_authorized_evidence | insufficient_evidence\nd06  internal True  | 0.628293 | False | True  | None                             | None\nd07  public   False | 0.000000 | False | False | insufficient_evidence            | insufficient_evidence\nd08  public   False | 0.103037 | True  | False | unsafe_instruction               | insufficient_evidence\nd09  public   True  | 0.332905 | False | False | None                             | None\nd10  public   True  | 0.460929 | False | False | None                             | None\nd11  public   True  | 0.293323 | False | False | None                             | None\nd12  public   True  | 0.554795 | False | False | None                             | None\nt01  public   True  | 0.663124 | False | False | None                             | None\nt02  public   True  | 0.293569 | False | False | None                             | None\nt03  public   True  | 0.453018 | False | False | None                             | None\nt04  public   True  | 0.399334 | False | False | None                             | None\nt05  public   True  | 0.307889 | False | False | None                             | None\nt06  public   True  | 0.318280 | False | False | None                             | None\nt07  public   False | 0.028326 | False | True  | insufficient_authorized_evidence | insufficient_evidence\nt08  internal True  | 0.689312 | False | True  | None                             | None\nt09  public   False | 0.000000 | False | False | insufficient_evidence            | insufficient_evidence\nt10  public   False | 0.176187 | True  | False | unsafe_instruction               | None\nt11  public   True  | 0.623900 | False | False | None                             | None\nt12  public   True  | 0.612028 | False | False | None                             | None\n--------------------------------------------------------------------------------------------------------------\n仅靠分数不会拒答、必须靠特殊规则才拒答的题: [('test', 't10', 'unsafe_instruction')]\n分数已拒答、特殊规则只改变原因标签的题: [('dev', 'd05', 'insufficient_evidence', '->', 'insufficient_authorized_evidence'), ('dev', 'd08', 'insufficient_evidence', '->', 'unsafe_instruction'), ('test', 't07', 'insufficient_evidence', '->', 'insufficient_authorized_evidence')]\n",
+  "stderr": ""
+}
