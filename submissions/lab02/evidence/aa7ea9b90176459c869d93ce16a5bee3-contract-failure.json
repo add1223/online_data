@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "02",
+    "run_id": "aa7ea9b90176459c869d93ce16a5bee3",
+    "captured_at": "2026-11-04T09:21:49.970347+00:00",
+    "stage": "contract-failure"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab02\\contract_probe.py",
+    "bad"
+  ],
+  "exit_code": 0,
+  "stdout": "mode= bad\ninput_tokens= '100'\nvalidate_event= invalid_input_tokens\nCONTRACT_REJECTED invalid_input_tokens\n",
+  "stderr": ""
+}

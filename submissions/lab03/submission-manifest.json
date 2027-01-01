@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "03",
-    "run_id": "ef47cb05ba404ceaac7285870bcf8fdd",
-    "captured_at": "2026-11-07T15:39:28.311918+00:00",
+    "run_id": "686b5fc5f4a942658e312ef64767551a",
+    "captured_at": "2026-12-06T10:15:54.823036+00:00",
     "stage": "submission"
   },
   "report": {
     "file": "实验03报告_2410311322.pdf",
-    "sha256": "4e18a3897409e879cb7a17b19bf9a35eb678725374f5c0a95b0467f076b8b0bf"
+    "sha256": "6fa7bb6c869b6b718ef863992c258f4c1948754b9fd19a35b021ec69236268c1"
   },
   "files": [
     {
@@ -150,6 +150,14 @@
       "sha256": "52634299d49298a7e510e467f4a5dd43041aa1fdaaa761cdc7079bd5dc286fc1"
     },
     {
+      "file": "evidence/93515195fadb49d891b7dfea1dfa0db8-verify.html",
+      "sha256": "9295b7c91f44f3678682c4578d64201ff39df63a7bc4933e950f163219c6a037"
+    },
+    {
+      "file": "evidence/93515195fadb49d891b7dfea1dfa0db8-verify.json",
+      "sha256": "36fd5c4fd31063c7cff1b6ce14eebc325e7068d8f6560af3e76fd4a3e286a300"
+    },
+    {
       "file": "evidence/99f07658851e4680a20e37748acb7895-student_latency.html",
       "sha256": "6a7984e57e6a3a03c45d2b3913df1522e1be4e8165e3c44f7a2992f815844b75"
     },
@@ -279,11 +287,11 @@
     },
     {
       "file": "实验03报告_2410311322.pdf",
-      "sha256": "4e18a3897409e879cb7a17b19bf9a35eb678725374f5c0a95b0467f076b8b0bf"
+      "sha256": "6fa7bb6c869b6b718ef863992c258f4c1948754b9fd19a35b021ec69236268c1"
     },
     {
       "file": "陶志杰-实验3-2410311322.docx",
-      "sha256": "8c5f5dc94637575c8eaa44fe8ab6d7029a968e019e53a00944648abbd06e97be"
+      "sha256": "1a56258bb2a76b2c8a59626f6f669697c021acb409c85a1ca9c4dfed9225e791"
     },
     {
       "file": "预测原稿.md",
@@ -409,6 +417,18 @@
         "run_id": "872f94e34cae41cfa74b6f76d1b08b9b",
         "captured_at": "2026-11-03T02:27:50.529245+00:00",
         "stage": "student_latency"
+      }
+    },
+    {
+      "file": "evidence/93515195fadb49d891b7dfea1dfa0db8-verify.json",
+      "sha256": "36fd5c4fd31063c7cff1b6ce14eebc325e7068d8f6560af3e76fd4a3e286a300",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "03",
+        "run_id": "93515195fadb49d891b7dfea1dfa0db8",
+        "captured_at": "2026-11-04T09:24:27.828749+00:00",
+        "stage": "verify"
       }
     },
     {

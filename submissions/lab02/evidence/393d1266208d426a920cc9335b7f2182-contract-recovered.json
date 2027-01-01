@@ -1,0 +1,21 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "02",
+    "run_id": "393d1266208d426a920cc9335b7f2182",
+    "captured_at": "2026-11-04T09:21:51.142633+00:00",
+    "stage": "contract-recovered"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab02\\contract_probe.py",
+    "fixed"
+  ],
+  "exit_code": 0,
+  "stdout": "mode= fixed\ninput_tokens= 100\nvalidate_event= None\nCONTRACT_RECOVERED accepted\n",
+  "stderr": ""
+}

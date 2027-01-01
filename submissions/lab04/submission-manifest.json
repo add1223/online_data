@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "04",
-    "run_id": "e4041947e86a4f359defbbc21c36ee39",
-    "captured_at": "2026-11-07T15:39:33.980529+00:00",
+    "run_id": "12fdee58fae14bc789a95b289a552ca0",
+    "captured_at": "2026-12-06T10:15:57.381131+00:00",
     "stage": "submission"
   },
   "report": {
     "file": "实验04报告_2410311322.pdf",
-    "sha256": "b6db1476d56535e5b2d49ccfd0475d215f3e2903db92ade4fc955f850461d2af"
+    "sha256": "6646e352fbcd15f1a688026079c989190a1e5a3ea777681b300cae29aaa8c314"
   },
   "files": [
     {
@@ -118,12 +118,28 @@
       "sha256": "eaaae742820187e9dea303ec7b3429e53856bf5a3817abb22003f0ae02409dc0"
     },
     {
+      "file": "evidence/dec2e3562df94202be90ffbeab603e6f-inspect_state.html",
+      "sha256": "918a97c1f906dab49e4c2847f24f99a3df01a3380abe71ef19de7a54c4dce84d"
+    },
+    {
+      "file": "evidence/dec2e3562df94202be90ffbeab603e6f-inspect_state.json",
+      "sha256": "b11b6a87e98f170543244e7e610989eeab04ffc55a45ad64986ffc8b6a9e1b04"
+    },
+    {
       "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.html",
       "sha256": "7268e757ca6c816bf786a7d9bd7af359ac481662d015c8291b68fac3248285eb"
     },
     {
       "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.json",
       "sha256": "f8e42b504e44828028799414a6dc982e41a046248b50f60539ea1ed62549c580"
+    },
+    {
+      "file": "evidence/fe49d09b41784dcfb516312ea75a6b6e-conflict-probe.html",
+      "sha256": "19c3046e63aa9c887e830a4853383371aa2454e03185b3541d38774753354edd"
+    },
+    {
+      "file": "evidence/fe49d09b41784dcfb516312ea75a6b6e-conflict-probe.json",
+      "sha256": "e2c2887ff4ec4bb38fef8652a8974f6974c516121034066bd504fbbb35e8adbd"
     },
     {
       "file": "screenshots/00-实验环境.png",
@@ -159,11 +175,11 @@
     },
     {
       "file": "实验04报告_2410311322.pdf",
-      "sha256": "b6db1476d56535e5b2d49ccfd0475d215f3e2903db92ade4fc955f850461d2af"
+      "sha256": "6646e352fbcd15f1a688026079c989190a1e5a3ea777681b300cae29aaa8c314"
     },
     {
       "file": "陶志杰-实验4-2410311322.docx",
-      "sha256": "c74d256ff62b348d260fa21ce5b207bb872ac753989941382671d13a38da7804"
+      "sha256": "69f439511c37660a091d2969b49d421c31be5854882b5371eb9585f7a03a4780"
     },
     {
       "file": "预测原稿.md",
@@ -208,6 +224,18 @@
       }
     },
     {
+      "file": "evidence/dec2e3562df94202be90ffbeab603e6f-inspect_state.json",
+      "sha256": "b11b6a87e98f170543244e7e610989eeab04ffc55a45ad64986ffc8b6a9e1b04",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "dec2e3562df94202be90ffbeab603e6f",
+        "captured_at": "2026-11-04T09:28:13.155215+00:00",
+        "stage": "inspect_state"
+      }
+    },
+    {
       "file": "evidence/f91e55ac90c34492b7155c0d586e770c-verify.json",
       "sha256": "f8e42b504e44828028799414a6dc982e41a046248b50f60539ea1ed62549c580",
       "_evidence": {
@@ -217,6 +245,18 @@
         "run_id": "f91e55ac90c34492b7155c0d586e770c",
         "captured_at": "2026-11-04T03:12:19.776057+00:00",
         "stage": "verify"
+      }
+    },
+    {
+      "file": "evidence/fe49d09b41784dcfb516312ea75a6b6e-conflict-probe.json",
+      "sha256": "e2c2887ff4ec4bb38fef8652a8974f6974c516121034066bd504fbbb35e8adbd",
+      "_evidence": {
+        "schema_version": 1,
+        "student_id": "2410311322",
+        "experiment_id": "04",
+        "run_id": "fe49d09b41784dcfb516312ea75a6b6e",
+        "captured_at": "2026-11-04T09:28:14.089131+00:00",
+        "stage": "conflict-probe"
       }
     }
   ],

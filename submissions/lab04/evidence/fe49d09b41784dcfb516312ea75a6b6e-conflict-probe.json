@@ -1,0 +1,20 @@
+{
+  "kind": "coursekit.run",
+  "_evidence": {
+    "schema_version": 1,
+    "student_id": "2410311322",
+    "experiment_id": "04",
+    "run_id": "fe49d09b41784dcfb516312ea75a6b6e",
+    "captured_at": "2026-11-04T09:28:14.089131+00:00",
+    "stage": "conflict-probe"
+  },
+  "result": null,
+  "artifacts": [],
+  "command": [
+    ".\\.venv\\Scripts\\python.exe",
+    ".\\submissions\\lab04\\conflict_probe.py"
+  ],
+  "exit_code": 0,
+  "stdout": "EXPECTED_CONFLICT Conflicting duplicate event_id; correction policy is required.\nrows_after_conflict= 1\noffset_after_conflict= 1\n",
+  "stderr": ""
+}

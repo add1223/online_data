@@ -4,13 +4,13 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "01",
-    "run_id": "78a974cf7fb148c081819e4f25e02398",
-    "captured_at": "2026-11-07T15:40:27.027076+00:00",
+    "run_id": "6b2a8fec35134f1d9eb42bc91caac557",
+    "captured_at": "2026-12-06T10:17:35.501836+00:00",
     "stage": "submission"
   },
   "report": {
     "file": "实验01报告_2410311322.pdf",
-    "sha256": "9a6431d2df8c95a6cd2e4f8054f562bd6d52646cf357b64a067a2f03cc12e086"
+    "sha256": "ea893048040d80bb85893121f9e1a9c5aa02659b22409060e8cbd10facf6236c"
   },
   "files": [
     {
@@ -191,11 +191,11 @@
     },
     {
       "file": "实验01报告_2410311322.pdf",
-      "sha256": "9a6431d2df8c95a6cd2e4f8054f562bd6d52646cf357b64a067a2f03cc12e086"
+      "sha256": "ea893048040d80bb85893121f9e1a9c5aa02659b22409060e8cbd10facf6236c"
     },
     {
       "file": "陶志杰-实验1-2410311322.docx",
-      "sha256": "6081c5d8e178ff678db2e8684a75ffa7d430d622e9e32c4ee550167d5ef56f4c"
+      "sha256": "cbad375427f745b7bfd31c6bdb968fc8576fb43a09a5fb20b5e5004c70c1dc93"
     },
     {
       "file": "预测原稿.md",
