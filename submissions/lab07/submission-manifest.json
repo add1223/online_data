@@ -4,8 +4,8 @@
     "schema_version": 1,
     "student_id": "2410311322",
     "experiment_id": "07",
-    "run_id": "f10961ef609e49418c772beb680f3b41",
-    "captured_at": "2026-12-06T10:16:04.920389+00:00",
+    "run_id": "33401dd9d8eb4c5dbbe20faa5a5416d7",
+    "captured_at": "2027-01-01T05:53:54.150100+00:00",
     "stage": "submission"
   },
   "report": {
@@ -15,7 +15,7 @@
   "files": [
     {
       "file": "AI使用记录.md",
-      "sha256": "68c19b1ea2c07bdc35b8d7acb030feace384cf508187618e02e5bd82bb15fee7"
+      "sha256": "5b6287b9bd3a44de44b550890a5ede503f6379d9ccc70a2e98ff956e8ec9383f"
     },
     {
       "file": "cache_capacity_check.py",

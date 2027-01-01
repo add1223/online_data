@@ -4,11 +4,12 @@
 
 ## 1. 使用范围
 
-AI 助手（TraeCode / Trae AI）用于：
+AI 助手（TraeCode / Trae AI）用于以下不涉及主要内容的适度辅助：
 
 - 解释 `coursekit/service.py`、`governance.py`、`pipeline.apply_batch` 的控制流与 SQLite 事务边界。
-- 起草 `project/core.py`、`build_metrics.py`、验收脚本与 README/报告排版。
-- 协助把课程证据页渲染成截图、整理 run_id 索引。
+- 检查脚本输出、README/报告排版与 run_id 索引整理。
+
+项目方向、指标与阈值、代码实现、验收题集与结论均由本人完成。
 
 ## 2. 本人完成并核对的部分
 

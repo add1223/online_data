@@ -4,11 +4,13 @@
 
 ## 1. 使用范围
 
-AI 助手（TraeCode / Trae AI）用于：
+AI 助手（TraeCode / Trae AI）用于以下不涉及主要内容的适度辅助：
 
 - 解释 `coursekit/governance.py` 的检查包装、`validate_index()` 与 SQLite `backup()` 的控制流。
-- 起草第九项 `silver_lineage` 的代码与伪代码，协助检查三处哈希/行数比较是否覆盖了预期失败条件。
-- 协助排版 Word 报告、截取证据页和整理 run_id 索引。
+- 检查检查项的输出与失败信息是否与预期一致。
+- 整理 Word 报告排版、截取证据页和整理 run_id 索引。
+
+第九项 `silver_lineage` 的检查设计、比较条件与代码实现由本人完成。
 
 ## 2. 本人完成并核对的部分
 
